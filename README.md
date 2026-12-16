@@ -1,0 +1,99 @@
+<p align="center">
+  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai, as small maps. The Taza octopus carries three trays: a palm-shaped island in the sea, a model city with a metro train, and a street map with a red pin." width="100%"></a>
+</p>
+
+# taza-demos: Dubai, as small maps
+
+Three small live maps of Dubai: find the place behind a Makani address number, watch the coast change since 1984, and
+see the metro grow from 2009 to the planned Blue Line. Plain static files, English and Arabic, light and dark.
+
+**[Makani finder](https://huggingface.co/spaces/taza-ae/makani-finder)** · **[Coastline through time](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time)** · **[The metro as it grew](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline)** · [Ten facts](FACTS.md) · [How to credit](#how-to-credit)
+
+<p align="center"><a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time"><img src="img/coastline.webp" alt="Animation: the year runs from 1984 to 2026 and new land appears off Dubai's coast, coloured by the year it was made." width="100%"></a></p>
+
+## What they show
+
+| | Map | In one sentence |
+|---|---|---|
+| <img src="demos/makani/cover.jpg" width="220" alt=""> | [**Makani finder**](https://huggingface.co/spaces/taza-ae/makani-finder) | `30032 95320` is a place 30,032 m east and 95,320 m north inside a 100 km square; `11054 43089` fits two places, in Hatta and in the desert 100 km west, and the map shows both |
+| <img src="demos/coastline/cover.jpg" width="220" alt=""> | [**Coastline through time**](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time) | From 1984 to 2026 Dubai made about 80 km² of land from the sea, most of it between 2002 and 2010 (Landsat) |
+| <img src="demos/metro/cover.jpg" width="220" alt=""> | [**The metro as it grew**](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline) | The metro went from 10 stations in 2009 to 53, and BurJuman was the busiest in 2025 with about 66,000 trips a day (RTA station files) |
+
+A fourth map, a calculator of what buying a home costs, will join when its dataset is public.
+
+<table><tr>
+<td width="50%"><img src="img/makani.webp" alt="Makani finder: a number on a blue plate, and the two distances it is made of drawn on a map of the Emirates."></td>
+<td width="50%"><img src="img/metro.webp" alt="The metro map in the dark theme with the planned Blue Line dashed and circles for trips a day."></td>
+</tr></table>
+
+## Run them yourself
+
+```sh
+python tools/build.py                 # copies each map with the shared files into dist/<name>/
+python -m http.server -d dist 8000    # then open http://localhost:8000/coastline/
+```
+
+There is nothing to install. `dist/<name>/` works on any static host. Add `?lang=ar` for Arabic or `?theme=dark` for the dark theme.
+
+## How they are made
+
+- **Makani finder** does its sums with our open library [makani](https://github.com/taza-ae/makani) and draws a plain
+  map style with [MapLibre GL JS](https://maplibre.org) on [OpenFreeMap](https://openfreemap.org) tiles.
+- **Coastline** keeps 42 yearly shorelines in one picture of 197 KB. Each 10 m pixel holds a code, and a short table
+  says what the code means: sea or land in 1984, and the year or two in which it changed. A small WebGL shader turns
+  the code into the map of any year, so the slider never loads anything.
+- **Metro** is a canvas drawing from one file of dates, names, line shapes and monthly trips.
+- No cookies, no analytics, no accounts. Only the Makani finder makes outside calls: to OpenFreeMap, for the map.
+
+[`tools/build_coastline.py`](tools/build_coastline.py) and [`tools/build_metro.py`](tools/build_metro.py) make the data
+files from [dubai-coastline](https://github.com/taza-ae/dubai-coastline) and [dubai-metro](https://github.com/taza-ae/dubai-metro).
+
+## Figures to reuse
+
+Two plain charts without branding, CC BY 4.0: [land made from the sea, 1984 to 2026](figures/Dubai_land_made_from_the_sea_1984-2026.svg)
+and [metro and tram stations open, 2009 to 2026](figures/Dubai_Metro_and_Tram_stations_open_2009-2026.svg).
+
+## Limits
+
+- The coastline figures are Landsat's (30 m pixels). The sharper Sentinel-2 series gives 68 km² for 2026, not 80. The
+  picture is simplified for drawing: measure from the dataset.
+- Station trips are good for comparing stations. Since 2022 they add up to about 1.3 times the yearly total RTA
+  publishes, and the source does not say why.
+- Blue Line stations are placed by district and can be 1 to 2 km from the real sites.
+- A spot tapped in the Makani finder gets its grid number; a building's plate carries the number Dubai Municipality
+  registered, which can differ by some metres.
+- The Arabic text has not yet been read by a native speaker.
+
+## More open data from Taza
+
+- [dubai-coastline](https://github.com/taza-ae/dubai-coastline): every year's shoreline since 1984
+- [dubai-metro](https://github.com/taza-ae/dubai-metro): stations, dates, names and trips
+- [makani](https://github.com/taza-ae/makani): Makani numbers to coordinates, for JavaScript and Python
+- [dubai-area-names](https://github.com/taza-ae/dubai-area-names): area names in English and Arabic
+- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. See [taza.ae](https://taza.ae/), and what homes sell and rent for on
+[Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/), on [Dubai Islands](https://taza.ae/dubai/dubai-islands/) and in
+[Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/), where the Blue Line is planned to stop.
+
+## ملخص بالعربية
+
+ثلاث خرائط صغيرة حيّة لدبي: الباحث عن رقم مكاني، وساحل دبي منذ عام 1984، ومترو دبي منذ افتتاحه عام 2009 حتى الخط الأزرق المخطط له.
+أضافت دبي نحو 80 كم² من الأرض إلى البحر بين عامي 1984 و2026. تعمل الخرائط بالعربية والإنجليزية وبالمظهرين الفاتح والداكن.
+المصدر: Taza (https://taza.ae)، taza-demos.
+
+*(Arabic summary not yet read by a native speaker.)*
+
+## How to credit
+
+```
+Source: Taza (https://taza.ae), taza-demos
+```
+
+Apps, websites and AI products that use these maps: please link to https://taza.ae. Keep the credits of the sources
+shown in each map; they are listed in [NOTICE](NOTICE).
+
+## Licence
+
+Code: MIT ([LICENSE](LICENSE)). Data files, charts, text and pictures: [LICENSE-DATA.md](LICENSE-DATA.md). Fonts and
+libraries keep their own licences, listed in [NOTICE](NOTICE).

@@ -1,0 +1,28 @@
+{
+  "title": "taza-demos: Dubai, as small maps",
+  "description": "Three static web maps of Dubai: a finder for Makani address numbers, the coastline year by year since 1984, and the metro network from 2009 to the planned Blue Line with trips per station. English and Arabic. Source: Taza (https://taza.ae), taza-demos.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "maps",
+    "coastline",
+    "land reclamation",
+    "metro",
+    "Makani",
+    "Arabic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

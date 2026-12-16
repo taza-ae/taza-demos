@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Helvetica, Arial, sans-serif" role="img"><title>Land made from the sea, Dubai, 1984 to 2026</title><desc>Area chart of net land added to Dubai's coast</desc>
+<rect width="900" height="520" fill="#fff"/><text x="64" y="30" font-size="20" font-weight="700" fill="#222">Land made from the sea, Dubai, 1984 to 2026</text><text x="64" y="50" font-size="13" fill="#555">Square kilometres, net of land lost to water, against 1984</text>
+<line x1="64" x2="710" y1="450.0" y2="450.0" stroke="#ddd"/><text x="50" y="454.0" font-size="13" text-anchor="end" fill="#555">0</text>
+<line x1="64" x2="710" y1="407.1" y2="407.1" stroke="#ddd"/><text x="50" y="411.1" font-size="13" text-anchor="end" fill="#555">10</text>
+<line x1="64" x2="710" y1="364.2" y2="364.2" stroke="#ddd"/><text x="50" y="368.2" font-size="13" text-anchor="end" fill="#555">20</text>
+<line x1="64" x2="710" y1="321.3" y2="321.3" stroke="#ddd"/><text x="50" y="325.3" font-size="13" text-anchor="end" fill="#555">30</text>
+<line x1="64" x2="710" y1="278.4" y2="278.4" stroke="#ddd"/><text x="50" y="282.4" font-size="13" text-anchor="end" fill="#555">40</text>
+<line x1="64" x2="710" y1="235.6" y2="235.6" stroke="#ddd"/><text x="50" y="239.6" font-size="13" text-anchor="end" fill="#555">50</text>
+<line x1="64" x2="710" y1="192.7" y2="192.7" stroke="#ddd"/><text x="50" y="196.7" font-size="13" text-anchor="end" fill="#555">60</text>
+<line x1="64" x2="710" y1="149.8" y2="149.8" stroke="#ddd"/><text x="50" y="153.8" font-size="13" text-anchor="end" fill="#555">70</text>
+<line x1="64" x2="710" y1="106.9" y2="106.9" stroke="#ddd"/><text x="50" y="110.9" font-size="13" text-anchor="end" fill="#555">80</text>
+<line x1="64" x2="710" y1="64.0" y2="64.0" stroke="#ddd"/><text x="50" y="68.0" font-size="13" text-anchor="end" fill="#555">90</text>
+<text x="64.0" y="472" font-size="13" text-anchor="middle" fill="#555">1984</text>
+<text x="156.3" y="472" font-size="13" text-anchor="middle" fill="#555">1990</text>
+<text x="233.2" y="472" font-size="13" text-anchor="middle" fill="#555">1995</text>
+<text x="310.1" y="472" font-size="13" text-anchor="middle" fill="#555">2000</text>
+<text x="387.0" y="472" font-size="13" text-anchor="middle" fill="#555">2005</text>
+<text x="463.9" y="472" font-size="13" text-anchor="middle" fill="#555">2010</text>
+<text x="540.8" y="472" font-size="13" text-anchor="middle" fill="#555">2015</text>
+<text x="617.7" y="472" font-size="13" text-anchor="middle" fill="#555">2020</text>
+<text x="710.0" y="472" font-size="13" text-anchor="middle" fill="#555">2026</text>
+<polygon points="64.0,450.0 94.8,451.7 110.1,453.4 125.5,453.9 140.9,453.9 156.3,454.7 171.7,448.3 187.0,456.4 202.4,456.0 217.8,457.7 233.2,448.3 248.6,454.7 264.0,456.0 279.3,454.3 294.7,456.4 310.1,454.3 325.5,453.9 340.9,450.0 356.2,421.3 371.6,399.8 387.0,365.1 402.4,318.3 417.8,264.7 433.1,224.0 448.5,199.5 463.9,180.7 479.3,197.4 494.7,184.1 510.0,163.9 525.4,162.2 540.8,161.8 556.2,134.8 571.6,146.3 587.0,136.9 602.3,148.5 617.7,142.5 633.1,140.8 648.5,114.2 663.9,115.0 679.2,117.6 694.6,104.7 710.0,106.9 710.0,450.0 694.6,450.0 679.2,450.0 663.9,450.0 648.5,450.0 633.1,450.0 617.7,450.0 602.3,450.0 587.0,450.0 571.6,450.0 556.2,450.0 540.8,450.0 525.4,450.0 510.0,450.0 494.7,450.0 479.3,450.0 463.9,450.0 448.5,450.0 433.1,450.0 417.8,450.0 402.4,450.0 387.0,450.0 371.6,450.0 356.2,450.0 340.9,450.0 325.5,450.0 310.1,450.0 294.7,450.0 279.3,450.0 264.0,450.0 248.6,450.0 233.2,450.0 217.8,450.0 202.4,450.0 187.0,450.0 171.7,450.0 156.3,450.0 140.9,450.0 125.5,450.0 110.1,450.0 94.8,450.0 64.0,450.0" fill="#2f7f9e" fill-opacity=".85"/>
+<text x="726" y="283.4" font-size="14" fill="#222">80 km² in 2026</text>
+<text x="64" y="506" font-size="12" fill="#555">Abu Dhabi border to Sharjah. Source: Taza, dubai-coastline, from Landsat imagery (USGS). CC BY 4.0</text></svg>

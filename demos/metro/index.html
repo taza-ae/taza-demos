@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Dubai Metro as it grew</title>
+<meta name="description" content="Every line and station of the Dubai Metro and Tram as it opened, from 2009 to the Blue Line planned for 2029, with the trips at each station since 2018.">
+<meta property="og:title" content="The Dubai Metro as it grew">
+<meta property="og:description" content="Every line and station as it opened, from 2009 to the planned Blue Line, with trips at each station.">
+<meta property="og:image" content="https://taza-ae-dubai-metro-timeline.static.hf.space/cover.jpg">
+<link rel="icon" href="shared/icon.svg" type="image/svg+xml">
+<link rel="preload" href="shared/fonts/ibm-plex-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/metro.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="stage">
+  <canvas class="map" id="map" tabindex="0" role="img" data-label="mapLabel" aria-label="Map of the Dubai Metro and Tram. Arrow keys move it, plus and minus zoom."></canvas>
+  <div id="labels" aria-hidden="true"></div>
+
+  <div class="bar">
+    <button class="pill" id="info" data-t="aboutBtn">About</button>
+    <button class="pill" id="lang" lang="ar">العربية</button>
+    <button class="icon" id="theme" data-label="themeBtn" aria-label="Light or dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+  </div>
+
+  <header class="head">
+    <h1 data-t="h1">The Dubai Metro as it grew</h1>
+    <p class="lead" data-t="lead">A line lights up the day its first train ran. A circle is trips a day at a station.</p>
+    <p class="year" id="year" aria-hidden="true"></p>
+    <p class="sum" id="sum" role="status"></p>
+    <p class="event" id="event"></p>
+  </header>
+
+  <aside class="card side" id="side">
+    <div id="net">
+      <ul class="lines" id="lines"></ul>
+      <h2 id="rankTitle"></h2>
+      <ol id="rank"></ol>
+      <p class="hint" id="hint"></p>
+      <label class="find"><span class="sr" data-t="find">Find a station</span><input id="find" list="all" autocomplete="off"><datalist id="all"></datalist></label>
+    </div>
+  </aside>
+  <section class="card one" id="stop" hidden aria-live="polite"></section>
+
+  <section class="card dock" data-label="dockLabel" aria-label="Timeline">
+    <button class="play" id="play" data-label="playBtn" aria-label="Play"></button>
+    <div class="track" id="track">
+      <svg id="chart" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <input type="range" id="t" step="1" data-label="month" aria-label="Month">
+      <div class="ticks" id="ticks" aria-hidden="true"></div>
+    </div>
+  </section>
+  <div class="oops" id="oops" hidden></div>
+</main>
+
+<dialog id="about" aria-labelledby="ah">
+  <button class="close" data-label="closeBtn" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="about">
+    <h2 id="ah" data-t="aboutTitle">What you are looking at</h2>
+    <p data-t="about1">Dubai's metro and tram on the days they grew: the Red Line in 2009, the Green Line in 2011, the Tram in 2014, the branch to Expo in 2021. The Blue Line is planned for 9 September 2029 and is drawn dashed.</p>
+    <p data-t="about2">From 2018 each circle shows the average trips a day at that station in that year. Choose a station to see its months, its opening day and the names it has had.</p>
+    <h3 data-t="dataTitle">Where it comes from</h3>
+    <p data-t="data1">The open dataset <a href="https://github.com/taza-ae/dubai-metro" target="_blank" rel="noopener">dubai-metro</a>. Trips, station positions and track shapes are open data of the Roads and Transport Authority (RTA), which has not reviewed this page. The shoreline is today's, from our dubai-coastline dataset.</p>
+    <p data-t="data2">Compare stations with each other, not early years with late ones: from 2022 the station files add up to about 1.31 times RTA's published total. Some months are missing. Tram counts after 2020 look wrong in the source and are left out.</p>
+    <p data-t="data3">The Blue Line runs through the districts RTA names, not along the engineering route. Its stations may lie 1 to 2 km from the points shown, and International City 3 has no published place.</p>
+    <h3 data-t="whoTitle">Who made it</h3>
+    <p data-t="who"><a href="https://taza.ae/" target="_blank" rel="noopener">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>
+    <h3 data-t="moreTitle">More demos</h3>
+    <ul data-others="metro"></ul>
+  </div>
+</dialog>
+</body>
+</html>

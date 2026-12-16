@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Makani finder: a Dubai address number on the map</title>
+<meta name="description" content="Type a ten-digit Dubai Makani number and see where it is, or tap the map and read the number of that spot. Works in your browser.">
+<meta property="og:title" content="Makani finder: a Dubai address number on the map">
+<meta property="og:description" content="Type a Dubai Makani number and see where it is, or tap the map and read the number.">
+<meta property="og:image" content="https://taza-ae-makani-finder.static.hf.space/cover.jpg">
+<link rel="icon" href="shared/icon.svg" type="image/svg+xml">
+<link rel="preload" href="shared/fonts/ibm-plex-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="stage">
+  <div class="map" id="map"></div>
+  <div class="cross" id="cross" hidden aria-hidden="true"></div>
+
+  <div class="bar">
+    <button class="pill" id="info" data-t="aboutBtn">About</button>
+    <button class="pill" id="lang" lang="ar">العربية</button>
+    <button class="icon" id="theme" data-label="themeBtn" aria-label="Light or dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+  </div>
+
+  <p class="card oops" id="oops" role="status" data-t="noMap" hidden>The map could not load. The numbers still work.</p>
+
+  <div class="panel">
+    <section class="card find">
+      <h1 data-t="h1">Makani finder</h1>
+      <p class="lead" data-t="lead">Building entrances in Dubai carry a ten-digit number. Type one, or tap the map to read the number of any spot.</p>
+      <form id="form" autocomplete="off">
+        <label class="sr" for="q" data-t="qLabel">Makani number or coordinates</label>
+        <input id="q" dir="ltr" inputmode="text" enterkeyhint="search" spellcheck="false" placeholder="30032 95320" aria-describedby="say">
+        <button class="go" data-t="go">Find</button>
+      </form>
+      <p class="say" id="say" role="alert" hidden></p>
+      <p class="try"><span data-t="try">Try</span>
+        <button data-q="26132 87899" data-t="exOne">Burj Khalifa</button>
+        <button data-q="11054 43089" data-t="exTwo">one number, two places</button></p>
+    </section>
+    <section class="card result" id="result" aria-live="polite" hidden>
+      <div class="plate" id="plate" dir="ltr"></div>
+      <p class="note" id="note" hidden></p>
+      <div class="choose" id="choose" role="group" hidden></div>
+      <div class="places" id="places"></div>
+      <button class="how" id="how" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8M4 20h13M8 20v-2M12 20v-2M4 16h2M4 12h2"/><circle cx="17" cy="8" r="2.4"/></svg><span data-t="how">Show how the number works</span></button>
+    </section>
+  </div>
+</main>
+
+<dialog id="about" aria-labelledby="ah">
+  <button class="close" data-label="closeBtn" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="about">
+    <h2 id="ah" data-t="aboutTitle">What you are looking at</h2>
+    <p data-t="about1">Makani is Dubai's address system. The ten digits are a place on a grid: the first five are metres east and the last five are metres north inside a 100 km square. This page turns a number into a place and a place into a number, in your browser.</p>
+    <p data-t="about2">The same ten digits repeat every 100 km. In Dubai that matters for Hatta: some of its numbers also fit the desert inland of the city, so you see both places.</p>
+    <p data-t="about3">A spot you tap has a grid number, but a plate on a building carries the number Dubai Municipality registered for its entrance, which can be some metres away. For registered numbers use the official <a href="https://www.makani.ae/" target="_blank" rel="noopener">makani.ae</a>.</p>
+    <h3 data-t="dataTitle">Where it comes from</h3>
+    <p data-t="data1">The sums are done by our open library <a href="https://github.com/taza-ae/makani" target="_blank" rel="noopener">makani</a> for JavaScript and Python. Checked against 1,761 of the Municipality's own points, it lands within 1.3&nbsp;m.</p>
+    <p data-t="data2">The map is drawn from <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> tiles with data by <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors. Your browser loads these tiles from OpenFreeMap (<a href="https://openfreemap.org/privacy/" target="_blank" rel="noopener">its privacy page</a>). What you type is not sent anywhere. Dubai Municipality has not reviewed this page.</p>
+    <h3 data-t="whoTitle">Who made it</h3>
+    <p data-t="who"><a href="https://taza.ae/" target="_blank" rel="noopener">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>
+    <h3 data-t="moreTitle">More demos</h3>
+    <ul data-others="makani"></ul>
+  </div>
+</dialog>
+</body>
+</html>

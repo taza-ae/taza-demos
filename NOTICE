@@ -1,0 +1,22 @@
+taza-demos
+Copyright 2026 Taza (https://taza.ae)
+
+Credit line: Source: Taza (https://taza.ae), taza-demos
+
+Data
+  Shorelines: dubai-coastline by Taza, CC BY 4.0. Landsat imagery courtesy of the U.S. Geological
+  Survey. Contains modified Copernicus Sentinel data (2017-2026).
+  Metro: dubai-metro by Taza. Ridership, station positions and line shapes derived from open data of the
+  Roads and Transport Authority (RTA), Dubai Data portal (https://data.dubai/), Dubai Open Data Licence.
+  Makani numbers are the address system of Dubai Municipality; the page ships no Makani register.
+  USGS, ESA, the European Commission, RTA and Dubai Municipality have not reviewed or endorsed this work.
+
+Base map of the Makani finder, loaded by the visitor's browser
+  OpenFreeMap (https://openfreemap.org) (c) OpenMapTiles (https://www.openmaptiles.org/)
+  Data from OpenStreetMap (https://www.openstreetmap.org/copyright), ODbL
+
+Shipped libraries and fonts
+  MapLibre GL JS 5.24.2, BSD 3-Clause: demos/makani/vendor/maplibre-LICENSE.txt
+  mapbox-gl-rtl-text 0.3.0, BSD 2-Clause: demos/makani/vendor/rtl-text-LICENSE.md
+  makani 1.0.0 by Taza, MIT: demos/makani/vendor/makani.js
+  IBM Plex Sans and IBM Plex Sans Arabic, SIL Open Font License 1.1: shared/fonts/OFL.txt
