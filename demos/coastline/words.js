@@ -13,7 +13,7 @@ export const words = {
     deira: "Deira", burDubai: "Bur Dubai", jumeirah: "Jumeirah", marina: "Dubai Marina", jebelAli: "Jebel Ali", gulf: "Arabian Gulf",
     aboutTitle: "What you are looking at",
     about1: "Dubai's shore as satellites saw it each year since 1984. Land that was already there is plain. Land made from the sea is coloured by the year it appeared: cool colours are older, warm colours newer. In the list, a bar takes the colour of the year the project was half built.",
-    about2: "The coast hardly moved until 2001. Nearly all the new land came between 2002 and 2010. Choose “Compare two” to see what was gained and what was dug out between any two years.",
+    about2: "The coast hardly moved until 2001. Most of the new land came between 2002 and 2010. Choose “Compare two” to see what was gained and what was dug out between any two years.",
     dataTitle: "Where it comes from",
     data1: "The open dataset <a href=\"https://github.com/taza-ae/dubai-coastline\" target=\"_blank\" rel=\"noopener\">dubai-coastline</a>, traced from Landsat and Sentinel-2. The figures are its Landsat series (30 m), one steady measure for all years. Sentinel-2 (10 m) sees narrow channels better and reads lower: 68 km² in 2026 against 80.",
     data2: "The map itself is smoothed for viewing: each spot keeps one or two years of change, and changes under 0.8 hectares are left out. Breakwaters and beaches count as land. 1985 has no clear picture. This is not a survey.",
