@@ -4,6 +4,7 @@ export const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 export const $ = (s, el = document) => el.querySelector(s);
 export const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 export const root = document.documentElement;
+if (window !== window.parent && location.hostname.endsWith(".hf.space")) root.dataset.hf = "";        // makes room for the buttons Hugging Face lays over the page
 
 const heard = [];
 /** Runs on every change of language or theme. */

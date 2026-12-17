@@ -94,3 +94,20 @@ dialog::backdrop{background:rgba(6,18,24,.5)}
   .about{padding:22px 20px 24px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* inside a Hugging Face page: its name plate lies over the top right corner, on narrow screens its menu button over the bottom right one */
+@media (min-width:640px){
+  :root[data-hf][dir=ltr] .bar{inset-block-start:52px}
+  :root[data-hf][dir=rtl] .panel{inset-block-start:72px}
+}
+@media (min-width:640px) and (max-width:760px){
+  :root[data-hf] .bar{inset-block-start:52px}
+  :root[data-hf] .head{inset-block-start:114px}
+  :root[data-hf] .panel{inset-block-start:52px}
+}
+@media (max-width:639.9px){
+  :root[data-hf] .mode{margin-right:40px}
+  :root[data-hf] .how{width:calc(100% - 46px);margin-right:46px}
+  :root[data-hf] .dock:not(:has(.mode)){padding-right:56px}
+  :root[data-hf] .one{padding-bottom:56px}
+}

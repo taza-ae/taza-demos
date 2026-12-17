@@ -19,7 +19,7 @@ see the metro grow from 2009 to the planned Blue Line. Plain static files, Engli
 | <img src="demos/coastline/cover.jpg" width="220" alt=""> | [**Coastline through time**](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time) | From 1984 to 2026 Dubai made about 80 km² of land from the sea, most of it between 2002 and 2010 (Landsat) |
 | <img src="demos/metro/cover.jpg" width="220" alt=""> | [**The metro as it grew**](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline) | The metro went from 10 stations in 2009 to 53, and BurJuman was the busiest in 2025 with about 66,000 trips a day (RTA station files) |
 
-A fourth map, a calculator of what buying a home costs, will join when its dataset is public.
+Related: a [calculator of what buying a home costs](https://taza-ae.github.io/buying-in-dubai-compared/) in Dubai and eight other places, from our dataset [buying-in-dubai-compared](https://github.com/taza-ae/buying-in-dubai-compared).
 
 <table><tr>
 <td width="50%"><img src="img/makani.webp" alt="Makani finder: a number on a blue plate, and the two distances it is made of drawn on a map of the Emirates."></td>

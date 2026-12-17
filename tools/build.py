@@ -2,7 +2,7 @@
 """Copy each demo with the shared files into dist/<name>/: plain static files, ready for a Space or any web host."""
 import os, shutil
 HERE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-DEMOS = ["makani", "coastline", "metro"]        # "buying-costs" joins when its own repository is public
+DEMOS = ["makani", "coastline", "metro"]
 
 
 def main():
