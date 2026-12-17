@@ -4,12 +4,16 @@
 
 # taza-demos: Dubai, as small maps
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319454.svg)](https://doi.org/10.5281/zenodo.25319454)
+
 Three small live maps of Dubai: find the place behind a Makani address number, watch the coast change since 1984, and
 see the metro grow from 2009 to the planned Blue Line. Plain static files, English and Arabic, light and dark.
 
 **[Makani finder](https://huggingface.co/spaces/taza-ae/makani-finder)** · **[Coastline through time](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time)** · **[The metro as it grew](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline)** · [Ten facts](FACTS.md) · [How to credit](#how-to-credit)
 
 <p align="center"><a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time"><img src="img/coastline.webp" alt="Animation: the year runs from 1984 to 2026 and new land appears off Dubai's coast, coloured by the year it was made." width="100%"></a></p>
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319454)
 
 ## What they show
 
@@ -93,6 +97,8 @@ Taza is a Dubai company that makes a free map of Dubai homes and publishes open 
 ```
 Source: Taza (https://taza.ae), taza-demos
 ```
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25319454
 
 Apps, websites and AI products that use these maps: please link to https://taza.ae. Keep the credits of the sources
 shown in each map; they are listed in [NOTICE](NOTICE).
