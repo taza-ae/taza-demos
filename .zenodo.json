@@ -1,13 +1,13 @@
 {
   "title": "taza-demos: Dubai, as small maps",
-  "description": "Three static web maps of Dubai: a finder for Makani address numbers, the coastline year by year since 1984, and the metro network from 2009 to the planned Blue Line with trips per station. English and Arabic. Source: Taza (https://taza.ae), taza-demos.",
+  "description": "<p>Three static web maps of Dubai: a finder for Makani address numbers, the coastline year by year since 1984, and the metro network from 2009 to the planned Blue Line with trips per station. English and Arabic. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-demos.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "upload_type": "software",
   "creators": [
     {
       "name": "Taza"
     }
   ],
-  "license": "MIT",
+  "license": "mit",
   "keywords": [
     "Dubai",
     "UAE",
@@ -20,9 +20,31 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://taza.ae/",
-      "relation": "isSupplementTo",
-      "scheme": "url"
+      "identifier": "https://huggingface.co/spaces/taza-ae/makani-finder",
+      "relation": "isVariantFormOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time",
+      "relation": "isVariantFormOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://huggingface.co/spaces/taza-ae/dubai-metro-timeline",
+      "relation": "isVariantFormOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
     }
-  ]
+  ],
+  "access_right": "open",
+  "language": "eng"
 }

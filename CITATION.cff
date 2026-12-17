@@ -9,7 +9,7 @@ authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-17"
 url: "https://github.com/taza-ae/taza-demos"
 repository-code: "https://github.com/taza-ae/taza-demos"
