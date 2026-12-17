@@ -66,11 +66,15 @@ and [metro and tram stations open, 2009 to 2026](figures/Dubai_Metro_and_Tram_st
 
 ## More open data from Taza
 
-- [dubai-coastline](https://github.com/taza-ae/dubai-coastline): every year's shoreline since 1984
-- [dubai-metro](https://github.com/taza-ae/dubai-metro): stations, dates, names and trips
-- [makani](https://github.com/taza-ae/makani): Makani numbers to coordinates, for JavaScript and Python
-- [dubai-area-names](https://github.com/taza-ae/dubai-area-names): area names in English and Arabic
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the
+  land each island added
+- [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
+  with its dates, monthly trips per station
+- [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
+  JavaScript and Python
+- [Dubai's islands](https://github.com/taza-ae/dubai-islands): man-made islands and reclaimed shores: dates, area
+  and outlines measured from satellite pictures
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. See [taza.ae](https://taza.ae/), and what homes sell and rent for on
 [Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/), on [Dubai Islands](https://taza.ae/dubai/dubai-islands/) and in
