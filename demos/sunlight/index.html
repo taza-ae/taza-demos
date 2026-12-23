@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sun on each side of a Dubai home</title>
+<meta name="description" content="Turn a home on a compass, pick a month and an hour, and see how much direct sun each side gets in Dubai on a cloudless day, with the whole year hour by hour.">
+<meta property="og:title" content="Sun on each side of a Dubai home">
+<meta property="og:description" content="Turn a home on a compass, pick a month and an hour, and see the direct sun on each side in Dubai.">
+<meta property="og:image" content="https://taza-ae-dubai-sunlight-by-side.static.hf.space/cover.jpg">
+<link rel="icon" href="shared/icon.svg" type="image/svg+xml">
+<link rel="preload" href="shared/fonts/ibm-plex-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/sun.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="stage">
+  <div class="bar">
+    <button class="pill" id="info" data-t="aboutBtn">About</button>
+    <button class="pill" id="lang" lang="ar">العربية</button>
+    <button class="icon" id="theme" data-label="themeBtn" aria-label="Light or dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+  </div>
+
+  <div class="flow" id="flow">
+    <header class="intro">
+      <h1 data-t="h1">Sun on each side of a Dubai home</h1>
+      <p class="lead" data-t="lead">Turn the home, pick a month and an hour. Each side shows its direct sun on a cloudless day.</p>
+      <p class="clock" id="clock" aria-hidden="true"></p>
+      <p class="sum" id="sum" role="status"></p>
+      <p class="day" id="day"></p>
+    </header>
+
+    <div class="sky">
+      <svg id="compass" viewBox="-200 -200 400 400" role="img" aria-label="Compass with a home in the middle"></svg>
+    </div>
+
+    <aside class="card side">
+      <div class="turn">
+        <button class="icon" id="ccw" data-label="turnLeft" aria-label="Turn the home to the left"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.05-4.95"/><path d="M5 4v4.5h4.5"/></svg></button>
+        <p id="faces" aria-live="polite"></p>
+        <button class="icon" id="cw" data-label="turnRight" aria-label="Turn the home to the right"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.05-4.95"/><path d="M19 4v4.5h-4.5"/></svg></button>
+      </div>
+      <h2 class="sr" data-t="sidesTitle">The four sides</h2>
+      <ul id="sides"></ul>
+      <dl id="one"></dl>
+    </aside>
+
+    <section class="card year">
+      <div class="heathead">
+        <h2 data-t="heatTitle">The year, hour by hour</h2>
+        <div class="seg" role="group" data-label="heatMode" aria-label="What the picture shows">
+          <button id="byMin" aria-pressed="true" data-t="heatMin">Minutes of sun</button>
+          <button id="byWh" aria-pressed="false" data-t="heatWh">Energy</button>
+        </div>
+      </div>
+      <div class="heat" id="heat" role="img"></div>
+      <p class="key" id="key"></p>
+    </section>
+  </div>
+
+  <section class="card deck" data-label="dockLabel" aria-label="Month and time of day">
+    <div class="row">
+      <div class="track" id="mtrack">
+        <div class="bars" id="mbars" aria-hidden="true"></div>
+        <input type="range" id="m" min="1" max="12" step="1" data-label="month" aria-label="Month">
+        <div class="ticks" id="mticks" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="row">
+      <button class="play" id="play" data-label="playBtn" aria-label="Play the day"></button>
+      <div class="track" id="htrack">
+        <div class="bars" id="hbars" aria-hidden="true"></div>
+        <input type="range" id="h" min="300" max="1200" step="10" data-label="hour" aria-label="Time of day">
+        <div class="ticks" id="hticks" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+  <div class="oops" id="oops" hidden></div>
+</main>
+
+<dialog id="about" aria-labelledby="ah">
+  <button class="close" data-label="closeBtn" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="about">
+    <h2 id="ah" data-t="aboutTitle">What you are looking at</h2>
+    <p data-t="about1">A home in the middle of a compass, in central Dubai, 25.2° N. Each side is a vertical wall that faces one of 16 compass directions. The sun is on a wall when it is above the horizon and in front of the wall.</p>
+    <p data-t="about2">Hours of direct sun count the minutes when that holds, averaged over all days of the month. A grazing sun counts too: the hours say when the wall is lit at all, and the energy says how much.</p>
+    <p id="aboutFact"></p>
+    <p data-t="about3">The sun's path, sunrise, sunset and the figures for the chosen moment are for the 15th of the month in 2027. Another year moves sunrise and sunset by about a minute and the angles by a fraction of a degree.</p>
+    <h3 data-t="limitsTitle">What it leaves out</h3>
+    <p data-t="limit1"><b>Shade from other towers, trees, fins and deep window reveals is not included.</b> In a dense part of the city a low sun is often blocked; the first and last hour on a wall are the least certain. Use it as the most sun a side can get.</p>
+    <p id="limitSky"></p>
+    <p data-t="limit3"><b>Sun on the outside of a wall, not heat inside.</b> Glass, blinds, insulation and air conditioning decide how warm a room gets. No real building is used.</p>
+    <h3 data-t="dataTitle">Where it comes from</h3>
+    <p data-t="data1">The tables and functions of the open dataset <a href="https://github.com/taza-ae/dubai-sunlight" target="_blank" rel="noopener">dubai-sunlight</a>. Sun position follows NOAA's solar calculator, after Jean Meeus's formulas. Strength comes from the Bird and Hulstrom (1981) clear-sky model, fed with Dubai's median dust from the Copernicus Atmosphere Monitoring Service and water vapour and pressure from ERA5 for each month.</p>
+    <p data-t="data2">Light on a wall is direct sun times the cosine of the angle it strikes at, plus half the sky light and half the light reflected from the ground. Against ERA5's cloudless hours over Dubai the model runs about 7% higher on flat ground: it is an upper bound for a clear day.</p>
+    <h3 data-t="whoTitle">Who made it</h3>
+    <p data-t="who"><a href="https://taza.ae/" target="_blank" rel="noopener">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>
+    <h3 data-t="moreTitle">More demos</h3>
+    <ul data-others="sunlight"></ul>
+  </div>
+</dialog>
+</body>
+</html>
