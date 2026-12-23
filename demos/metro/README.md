@@ -47,9 +47,10 @@ outside calls. RTA has not reviewed this page.
 ## Limits
 
 Compare stations with each other, not with network totals: since 2022 the station files add up to about 1.3 times the
-yearly total RTA publishes. The portal has no usable metro figures for October 2020 to April 2021 and September to
-November 2023, nor for the tram since October 2020. Blue Line stations are placed by the districts RTA names and can be 1 to 2 km from the
-real sites. Some Arabic station names are ours, until an official spelling is in the data.
+yearly total RTA publishes. The portal has no usable metro figures for October 2020 to April 2021, September to
+November 2023, May and October 2024 or the months after January 2026, nor for the tram since October 2020. Blue Line
+stations are placed by the districts RTA names and can be 1 to 2 km from the real sites. Some Arabic station names are
+ours, until an official spelling is in the data.
 
 ## Who made it
 
