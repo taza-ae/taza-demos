@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Property rules of the seven emirates</title>
+<meta name="description" content="Who may own a home, what it costs to register a sale or a mortgage, how far rent may rise and how much notice a landlord must give, for each of the seven emirates of the UAE side by side, with the law or official page behind every cell.">
+<meta property="og:title" content="Property rules of the seven emirates">
+<meta property="og:description" content="Ownership, fees, rent rises and notices in each emirate of the UAE, side by side, each with its official source.">
+<meta property="og:image" content="https://taza-ae-uae-emirates-property-rules.static.hf.space/cover.jpg">
+<link rel="icon" href="shared/icon.svg" type="image/svg+xml">
+<link rel="preload" href="shared/fonts/ibm-plex-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/rules.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="stage">
+  <div class="bar">
+    <button class="pill" id="info" data-t="aboutBtn">About</button>
+    <button class="pill" id="lang" lang="ar">العربية</button>
+    <button class="icon" id="theme" data-label="themeBtn" aria-label="Light or dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+  </div>
+
+  <div class="top">
+    <header class="intro">
+      <h1 data-t="h1">Property rules of the seven emirates</h1>
+      <p class="lead" data-t="lead">Most property rules in the UAE are set by each emirate. Pick a question and read the seven rulebooks side by side, each with its official source.</p>
+    </header>
+    <figure class="atlas" id="atlas" aria-hidden="true"></figure>
+    <nav class="topics" data-label="topicsLabel" aria-label="Question">
+      <div class="chips" id="topics" role="radiogroup" data-label="topicsLabel" aria-label="Question"></div>
+    </nav>
+    <div class="asked">
+      <h2 id="q"></h2>
+      <p class="said" id="said"></p>
+      <p id="tally" role="status"></p>
+    </div>
+  </div>
+
+  <section class="answer" aria-labelledby="q">
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="fed" aria-labelledby="fedh">
+    <h2 id="fedh" data-t="fedTitle">What applies everywhere</h2>
+    <p class="fedlead" data-t="fedLead">A few property rules are federal and are the same in all seven emirates.</p>
+    <div class="fedgrid" id="fed"></div>
+  </section>
+
+  <footer class="foot">
+    <p data-t="foot">Information from public sources, not legal advice. The Arabic text of a law and the authority's own page prevail. Check the source of a rule before you rely on it.</p>
+    <p class="credit" lang="en" dir="ltr">Source: Taza (<a href="https://taza.ae/" target="_blank" rel="noopener">https://taza.ae</a>), uae-emirates-property-rules, CC BY 4.0</p>
+    <p class="credit" id="mapcredit" lang="en" dir="ltr"></p>
+  </footer>
+  <div class="oops" id="oops" hidden></div>
+</main>
+
+<dialog id="about" aria-labelledby="ah">
+  <button class="close" data-label="closeBtn" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="about">
+    <h2 id="ah" data-t="aboutTitle">What you are looking at</h2>
+    <p data-t="about1">Who may own a home, what it costs to register a sale or a mortgage, how far rent may rise, how much notice a landlord must give and which authority to call, for each of the seven emirates of the UAE side by side, with the law or official page behind every cell.</p>
+    <p data-t="about2">People often apply Dubai's rules to Sharjah or Abu Dhabi. Most property rules in the UAE are set by each emirate, so the 4% transfer fee, Ejari, the RERA rent index and the 90-day notice are Dubai's, not the country's.</p>
+    <h3 data-t="dataTitle">Where it comes from</h3>
+    <p data-t="data1">The open dataset uae-emirates-property-rules. Each record cites a law, decree, executive resolution, an official gazette or the service page of the authority that charges the fee. The rules were read at the official source in December 2026, and each cell shows the day its source was read.</p>
+    <p data-t="data2">Most emirates publish their laws in Arabic only. The one-line summaries are our own words, in English and Arabic; the Arabic lines are not yet reviewed by a native speaker. Law names and source names are shown as the dataset gives them.</p>
+    <h3 data-t="limitsTitle">Limits</h3>
+    <p data-t="limits1">53 of 63 cells have an official source and 10 are gaps, most of them in Umm Al Quwain and Fujairah. A gap is a cell for which no readable official source was found. It says so and is not filled from other tables or from memory.</p>
+    <p data-t="limits2">Several figures come from service pages, not from a published fee instrument: the Sharjah and Ajman lease attestation fees, the Ras Al Khaimah mortgage fee and Abu Dhabi's 2% sale fee. Abu Dhabi's 0% rent rise was announced on 3 June 2026 "until further notice". Free zones, hotel apartments, government housing grants and commercial-only rules are not covered.</p>
+    <p data-t="limits3">Information from public sources, not legal advice. The Arabic text of a law and the authority's own page prevail. None of the authorities named here has reviewed or endorsed this work. The small maps are a simplified drawing of the emirates' outlines from OpenStreetMap; they have no legal meaning.</p>
+    <h3 data-t="whoTitle">Who made it</h3>
+    <p data-t="who"><a href="https://taza.ae/" target="_blank" rel="noopener">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>
+    <h3 data-t="moreTitle">More demos</h3>
+    <ul data-others="emirates"></ul>
+  </div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,114 @@
+/* This page is read like a document, so it scrolls: the shared stage is made for a map that fills the screen. */
+:root{--ok:#1f7d48}
+:root[data-theme=dark]{--ok:#4fc784}
+html,body{height:auto;min-height:100%}
+body{overflow:visible}
+.stage{position:relative;inset:auto;overflow:visible;overflow-x:clip;min-height:100dvh;max-width:1500px;margin:0 auto;padding:66px var(--pad) 76px}
+.shapes{position:absolute}
+
+.top{display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto auto 1fr;column-gap:44px;align-items:start}
+.intro,.topics,.asked{grid-column:1;min-width:0}
+h1{font-size:26px;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+:lang(ar) h1{letter-spacing:0}
+.lead{color:var(--soft);margin-top:6px;max-width:62ch}
+
+/* the question: a row of choices */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips button{min-height:40px;padding:8px 15px;border-radius:20px;background:var(--card);box-shadow:0 1px 2px rgba(16,38,47,.1);font-size:14px;line-height:1.25;text-align:start;transition:background .15s}
+.chips button:hover{background:var(--solid)}
+.chips button[aria-checked=true]{background:var(--ink);color:var(--solid);font-weight:600}
+
+/* the northern emirates large, Abu Dhabi running off the frame: land on the sea, as on the family's maps */
+.atlas{grid-column:2;grid-row:1 / span 3}
+.atlas svg{display:block;width:100%;height:auto;-webkit-mask:linear-gradient(to right,transparent,#000 34%),linear-gradient(to top,transparent,#000 30%);-webkit-mask-composite:source-in;mask:linear-gradient(to right,transparent,#000 34%),linear-gradient(to top,transparent,#000 30%);mask-composite:intersect}
+.atlas use{fill:var(--land);stroke:var(--sea);stroke-width:2.2;stroke-linejoin:round;transition:fill .15s}
+.atlas use.gap{fill:url(#hatch)}
+.atlas use.hot{fill:var(--accent)}
+.hatch-back{fill:var(--land);opacity:.45}
+.hatch-line{stroke:var(--faint);stroke-width:2.4}
+.atlas figcaption{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:12.5px;color:var(--soft)}
+.atlas figcaption span{display:inline-flex;align-items:center;gap:6px}
+.atlas b{font-weight:400}
+.k{width:14px;height:10px;border-radius:3px;background:var(--land);box-shadow:0 0 0 1px var(--line)}
+.k.gap{background:repeating-linear-gradient(135deg,var(--faint) 0 1.5px,transparent 1.5px 4.5px)}
+
+.asked{margin-top:30px}
+.asked h2{font-size:22px;line-height:1.25;text-wrap:balance;max-width:44ch}
+.said{margin-top:10px;color:var(--soft);max-width:72ch;padding-inline-start:12px;border-inline-start:3px solid var(--accent)}
+.said b{color:var(--ink)}
+#tally{margin-top:8px;font-size:13.5px;color:var(--soft)}
+#tally .num{color:var(--ink);font-weight:600}
+
+/* seven cells: one under another on a phone, two across on a tablet, a row of seven with aligned parts on a wide screen */
+.grid,.fedgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:18px}
+.cell{display:grid;grid-template-rows:auto auto auto 1fr;align-content:start;gap:8px;min-width:0;padding:14px 16px 12px;border-radius:var(--r);background:var(--solid);box-shadow:var(--shadow);transition:box-shadow .15s}
+.cell.hot{box-shadow:0 0 0 2px var(--accent),var(--shadow)}
+.cell.gap{background:repeating-linear-gradient(135deg,transparent 0 8px,var(--wash) 8px 9px),var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.cell.gap.hot{box-shadow:0 0 0 2px var(--accent)}
+.cell header{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:38px}
+.cell h3{font-size:17px;line-height:1.2}
+.mini{flex:none;width:46px;height:42px}
+.mini.whole{width:54px}
+.mini .land{fill:var(--sea)}
+[data-theme=dark] .mini .land{fill:var(--land)}
+.mini .on{fill:var(--accent)}
+.when{display:flex;align-items:baseline;gap:7px;font-size:13px;line-height:1.35;color:var(--soft)}
+.when i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--ok);transform:translateY(-1px)}
+.when.gap i{background:none;box-shadow:inset 0 0 0 1.5px var(--faint)}
+.rule{font-size:15.5px;line-height:1.45;overflow-wrap:anywhere}
+:lang(ar) .rule{line-height:1.7}
+.cell.gap .rule{color:var(--soft)}
+.src h4,.before h4{font-size:12px;font-weight:600;color:var(--soft);margin-bottom:1px}
+.src ul{list-style:none}
+.src a{display:inline-block;padding:4px 0;font-size:13px;line-height:1.35;overflow-wrap:anywhere;text-underline-offset:3px;text-decoration-color:var(--accent);text-decoration-thickness:1.5px}
+.src a:hover{text-decoration-thickness:2.5px}
+[dir=rtl] .src li,[dir=rtl] .law{text-align:right}
+.more summary{font-size:13px;color:var(--soft);cursor:pointer;padding:4px 0;width:fit-content;border-radius:6px}
+.more summary:hover{color:var(--ink)}
+.more[open] summary{color:var(--ink);font-weight:600}
+.law{margin-top:4px;font-size:13px;line-height:1.4;color:var(--soft);overflow-wrap:anywhere}
+.law span{display:block;margin-top:2px}
+.before{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:14px;line-height:1.45}
+.before .span{font-size:12.5px;color:var(--soft)}
+.before .src{margin-top:6px}
+.read{font-size:12px;color:var(--soft)}
+
+.fed{margin-top:44px}
+.fed h2{font-size:19px}
+.fedlead{color:var(--soft);margin-top:4px}
+.foot{margin-top:34px;max-width:84ch;font-size:13px;color:var(--soft)}
+.foot p+p{margin-top:6px}
+.foot .credit{font-size:12.5px}
+[dir=rtl] .foot .credit{text-align:right}
+.foot a{text-underline-offset:3px}
+
+@media (min-width:700px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fedgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:1180px){
+  .grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+  .grid .cell{grid-row:span 6;grid-template-rows:subgrid;padding:13px 14px 11px}
+  .grid .rule{font-size:14.5px}
+  .grid .cell h3{font-size:16px}
+}
+@media (max-width:999.9px){
+  .top{display:contents}
+  .atlas{display:none}
+}
+@media (max-width:760px){
+  .stage{padding-top:58px;padding-bottom:84px}
+  h1{font-size:23px}
+  .lead{font-size:14.5px}
+  /* the questions stay in reach while the seven cards scroll under them */
+  .topics{position:sticky;inset-block-start:0;z-index:4;margin:12px calc(-1*var(--pad)) 0;padding:8px 0;background:color-mix(in srgb,var(--sea) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .chips{flex-wrap:nowrap;overflow-x:auto;margin-top:0;padding:2px var(--pad);scrollbar-width:none;scroll-padding-inline:var(--pad)}
+  .chips::-webkit-scrollbar{display:none}
+  .chips button{flex:none;white-space:nowrap}
+  .asked{margin-top:14px}
+  .asked h2{font-size:20px}
+  .src a{padding:6px 0}
+  .more summary{padding:7px 0}
+}
+/* inside a Hugging Face page its name plate lies over the top right corner from 640 px: everything starts below it */
+@media (min-width:640px){:root[data-hf] .stage{padding-top:118px}}
