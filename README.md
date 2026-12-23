@@ -23,6 +23,15 @@ see the metro grow from 2009 to the planned Blue Line. Plain static files, Engli
 | [**Coastline through time**](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time) | From 1984 to 2026 Dubai made about 80 km² of land from the sea, most of it between 2002 and 2010 (Landsat) |
 | [**The metro as it grew**](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline) | The metro went from 10 stations in 2009 to 53, and BurJuman was the busiest in 2025 with about 66,000 trips a day (RTA station files) |
 
+And four small tools on the same shared files:
+
+| Tool | In one sentence |
+|---|---|
+| [**Sun on each side of a home**](https://huggingface.co/spaces/taza-ae/dubai-sunlight-by-side) | Turn a home, pick a month and an hour: in June a north wall in Dubai gets more hours of direct sun than a south wall |
+| [**Costs before the keys**](https://huggingface.co/spaces/taza-ae/dubai-move-in-costs) | What a tenant pays before moving in, split into rent paid ahead, money that comes back and money that is gone |
+| [**Rent cheques**](https://huggingface.co/spaces/taza-ae/dubai-rent-cheques) | Splits a rent into 1 to 12 dated cheques that add up to the fils, with each amount in English and Arabic words |
+| [**Rules of the seven emirates**](https://huggingface.co/spaces/taza-ae/uae-emirates-property-rules) | Nine questions about owning and renting, answered emirate by emirate with the official source |
+
 Related: a [calculator of what buying a home costs](https://taza-ae.github.io/buying-in-dubai-compared/) in Dubai and eight other places, from our dataset [buying-in-dubai-compared](https://github.com/taza-ae/buying-in-dubai-compared).
 
 <table><tr>
@@ -47,6 +56,9 @@ There is nothing to install. `dist/<name>/` works on any static host. Add `?lang
   says what the code means: sea or land in 1984, and the year or two in which it changed. A small WebGL shader turns
   the code into the map of any year, so the slider never loads anything.
 - **Metro** is a canvas drawing from one file of dates, names, line shapes and monthly trips.
+- **The four tools** run our open libraries and tables unchanged: [dubai-sunlight](https://github.com/taza-ae/dubai-sunlight),
+  [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs), [dubai-rent-cheques](https://github.com/taza-ae/dubai-rent-cheques)
+  and [uae-emirates-property-rules](https://github.com/taza-ae/uae-emirates-property-rules).
 - No cookies, no analytics, no accounts. Only the Makani finder makes outside calls: to OpenFreeMap, for the map.
 
 [`tools/build_coastline.py`](tools/build_coastline.py) and [`tools/build_metro.py`](tools/build_metro.py) make the data

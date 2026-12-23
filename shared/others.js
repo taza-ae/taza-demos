@@ -4,6 +4,10 @@ const demos = [
   { id: "makani", space: "makani-finder", en: "Makani finder", ar: "الباحث عن مكاني" },
   { id: "coastline", space: "dubai-coastline-through-time", en: "Coastline through time", ar: "ساحل دبي عبر الزمن" },
   { id: "metro", space: "dubai-metro-timeline", en: "The metro as it grew", ar: "نمو مترو دبي" },
+  { id: "sunlight", space: "dubai-sunlight-by-side", en: "Sun on each side of a home", ar: "الشمس على كل جهة من المنزل" },
+  { id: "movein", space: "dubai-move-in-costs", en: "Costs before the keys", ar: "ما تدفعه قبل المفاتيح" },
+  { id: "cheques", space: "dubai-rent-cheques", en: "Rent cheques", ar: "شيكات الإيجار" },
+  { id: "emirates", space: "uae-emirates-property-rules", en: "Rules of the seven emirates", ar: "قواعد الإمارات السبع" },
 ];
 export function others() {
   const ul = $("[data-others]");

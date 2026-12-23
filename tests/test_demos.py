@@ -3,7 +3,7 @@ import json, os, re, unittest
 from pathlib import Path
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-DEMOS = ["makani", "coastline", "metro"]
+DEMOS = ["makani", "coastline", "metro", "sunlight", "movein", "cheques", "emirates"]
 read = lambda *p: Path(ROOT, *p).read_text(encoding="utf-8")
 
 

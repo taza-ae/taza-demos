@@ -12,6 +12,7 @@
 ## Links
 
 - Maps: https://huggingface.co/spaces/taza-ae/makani-finder https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time https://huggingface.co/spaces/taza-ae/dubai-metro-timeline
+- Tools: https://huggingface.co/spaces/taza-ae/dubai-sunlight-by-side https://huggingface.co/spaces/taza-ae/dubai-move-in-costs https://huggingface.co/spaces/taza-ae/dubai-rent-cheques https://huggingface.co/spaces/taza-ae/uae-emirates-property-rules
 - Data: https://github.com/taza-ae/dubai-coastline https://github.com/taza-ae/dubai-metro https://github.com/taza-ae/makani
 - Home prices and rents on a map of Dubai: https://taza.ae/
 

@@ -2,7 +2,7 @@
 """Copy each demo with the shared files into dist/<name>/: plain static files, ready for a Space or any web host."""
 import os, shutil
 HERE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-DEMOS = ["makani", "coastline", "metro"]
+DEMOS = ["makani", "coastline", "metro", "sunlight", "movein", "cheques", "emirates"]
 
 
 def main():
