@@ -1,0 +1,13 @@
+Copyright 2026 Taza (https://taza.ae/)
+
+Records, timeline, documentation, charts and pictures: CC BY 4.0. Code: MIT. See LICENSE.md.
+
+When you use this data, please credit:
+  Source: Taza (https://taza.ae), dubai-move-in-costs
+
+We ask apps, websites and AI products that use it to show that line or a link to https://taza.ae near the result.
+
+The figures are read from the sources listed in SOURCES.md (Dubai Land Department and its Rental Disputes Center,
+Dubai Electricity and Water Authority, Dubai Municipality, the Dubai Legislation Portal, the UAE Government portal, the
+UAE Ministry of Finance, and two dated press articles for market customs). None of them has reviewed or endorsed this
+work. Information, not legal or financial advice.

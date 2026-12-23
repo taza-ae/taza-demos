@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>What you pay before the keys to a rented home in Dubai</title>
+<meta name="description" content="Every dirham a tenant pays before getting the keys to a rented home in Dubai, item by item: rent paid ahead, money that comes back, money that is gone, each with its official source.">
+<meta property="og:title" content="What you pay before the keys to a rented home in Dubai">
+<meta property="og:description" content="Rent paid ahead, money that comes back, money that is gone. Each line of the bill with its official source.">
+<meta property="og:image" content="https://taza-ae-dubai-move-in-costs.static.hf.space/cover.jpg">
+<link rel="icon" href="shared/icon.svg" type="image/svg+xml">
+<link rel="preload" href="shared/fonts/ibm-plex-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/index.js">
+<link rel="modulepreload" href="vendor/data.js">
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="stage">
+  <div class="bar">
+    <button class="pill" id="info" data-t="aboutBtn">About</button>
+    <button class="pill" id="lang" lang="ar">العربية</button>
+    <button class="icon" id="theme" data-label="themeBtn" aria-label="Light or dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+  </div>
+
+  <header class="intro">
+    <h1 data-t="h1">What you pay before the keys to a rented home in Dubai</h1>
+    <p class="lead" data-t="lead">Rent paid ahead, money that comes back, money that is gone. Each figure comes from an official page or, for customs, a dated press source.</p>
+  </header>
+
+  <div class="cols">
+    <form class="ask" id="f" novalidate data-label="askLabel" aria-label="Your lease">
+      <div class="field rent">
+        <label for="rent" data-t="rent">Yearly rent, AED</label>
+        <input id="rent" type="number" inputmode="numeric" min="1" step="1000" value="85000" autocomplete="off">
+      </div>
+      <div class="field">
+        <span class="lbl" id="l-home" data-t="home">Home</span>
+        <div class="seg" role="group" aria-labelledby="l-home" data-k="home">
+          <button type="button" aria-pressed="true" data-v="flat" data-t="flat">Flat</button>
+          <button type="button" aria-pressed="false" data-v="villa" data-t="villa">Villa</button>
+        </div>
+      </div>
+      <div class="field">
+        <span class="lbl" id="l-furn" data-t="furn">Furnished</span>
+        <div class="seg" role="group" aria-labelledby="l-furn" data-k="furn">
+          <button type="button" aria-pressed="true" data-v="0" data-t="no">No</button>
+          <button type="button" aria-pressed="false" data-v="1" data-t="yes">Yes</button>
+        </div>
+      </div>
+      <div class="field wide">
+        <span class="lbl" id="l-cheques" data-t="cheques">Rent cheques</span>
+        <div class="seg" role="group" aria-labelledby="l-cheques" data-k="cheques">
+          <button type="button" aria-pressed="false" data-v="1">1</button>
+          <button type="button" aria-pressed="false" data-v="2">2</button>
+          <button type="button" aria-pressed="false" data-v="3">3</button>
+          <button type="button" aria-pressed="true" data-v="4">4</button>
+          <button type="button" aria-pressed="false" data-v="6">6</button>
+          <button type="button" aria-pressed="false" data-v="12">12</button>
+        </div>
+      </div>
+      <div class="field wide inline">
+        <span class="lbl" id="l-broker" data-t="broker">Through a broker</span>
+        <div class="seg" role="group" aria-labelledby="l-broker" data-k="broker">
+          <button type="button" aria-pressed="false" data-v="0" data-t="no">No</button>
+          <button type="button" aria-pressed="true" data-v="1" data-t="yes">Yes</button>
+        </div>
+      </div>
+
+      <details class="own">
+        <summary data-t="more">Your contract's figures and extras</summary>
+        <div class="pair">
+          <div class="field"><label for="dep" data-t="dep">Deposit, % of rent</label><input id="dep" type="number" inputmode="decimal" min="0" step="1" autocomplete="off"></div>
+          <div class="field"><label for="com" data-t="com">Commission, % of rent</label><input id="com" type="number" inputmode="decimal" min="0" step="0.5" autocomplete="off"></div>
+        </div>
+        <div class="field">
+          <span class="lbl" id="l-ejari" data-t="ejari">Ejari</span>
+          <div class="seg" role="group" aria-labelledby="l-ejari" data-k="ejari">
+            <button type="button" aria-pressed="true" data-v="online" data-t="online">Online</button>
+            <button type="button" aria-pressed="false" data-v="trustee_centre" data-t="centre">Trustee centre</button>
+          </div>
+        </div>
+        <div class="field">
+          <span class="lbl" id="l-meter" data-t="meter">DEWA meter</span>
+          <div class="seg" role="group" aria-labelledby="l-meter" data-k="meter">
+            <button type="button" aria-pressed="true" data-v="small" data-t="small">Small</button>
+            <button type="button" aria-pressed="false" data-v="large" data-t="large">Large</button>
+          </div>
+        </div>
+        <p class="note" data-t="extrasnote">Cooling, gas, internet and permits are set by companies and buildings, so they start at zero: enter what you are quoted.</p>
+        <div class="pair" id="extras">
+          <div class="field"><label for="inc" data-t="inc">Year-two rent change, %</label><input id="inc" type="number" inputmode="decimal" step="1" value="0" autocomplete="off"></div>
+        </div>
+      </details>
+    </form>
+
+    <section class="result" aria-labelledby="rh">
+      <h2 id="rh" data-t="before">Paid before the keys</h2>
+      <p class="total" id="total" role="status"></p>
+      <div class="split" id="split" role="img"></div>
+      <ul class="legend" id="legend"></ul>
+      <div class="paper"><div class="receipt" id="receipt"></div></div>
+    </section>
+
+    <aside class="after" aria-labelledby="afh">
+      <h2 id="afh" data-t="afterTitle">After the keys</h2>
+      <div id="after"></div>
+    </aside>
+  </div>
+
+  <footer class="foot">
+    <p data-t="disc">Information from public sources, not legal or financial advice. The authority's own page and your contract prevail. Deposit and commission are customs and can be negotiated.</p>
+    <p class="credit" lang="en" dir="ltr">Source: Taza (<a href="https://taza.ae/" target="_blank" rel="noopener">https://taza.ae</a>), dubai-move-in-costs</p>
+  </footer>
+
+  <div class="dock" id="dock" aria-hidden="true"><i id="dockbar"></i><span data-t="before">Paid before the keys</span><b id="docktotal"></b></div>
+</main>
+
+<dialog id="about" aria-labelledby="ah">
+  <button class="close" data-label="closeBtn" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="about">
+    <h2 id="ah" data-t="aboutTitle">What you are looking at</h2>
+    <p data-t="about1">Every dirham a tenant pays before getting the keys to a rented home in Dubai, each with its source, whether it comes back, how, and when; then what the first and second years cost on top of rent.</p>
+    <p data-t="about2">The total is split into rent paid ahead, money that comes back, and money that is gone. Open a line of the bill to see how it is worked out and where the figure is published.</p>
+    <h3 data-t="dataTitle">Where it comes from</h3>
+    <p data-t="data1">The arithmetic is done in your browser by the open JavaScript library of dubai-move-in-costs, unchanged, from its own records. Official fees are as published by the Dubai Land Department and DEWA on 17 December 2026; the 5% deposit and 5% commission are market customs, not law.</p>
+    <p data-t="data2">Cooling, gas, internet and permits are set by companies and buildings, so they start at zero: enter what you are quoted.</p>
+    <h3 data-t="limitsTitle">Limits</h3>
+    <p data-t="limits1">Dubai only, residential homes. Not covered: holiday homes, rooms in shared flats, company leases, and moving companies.</p>
+    <p data-t="limits2">VAT on DEWA's activation and move-out charges is not stated on DEWA's pages and is not added. The rent increase in year two is your input; the legal cap needs the official DLD Rental Index, which this dataset does not hold.</p>
+    <p data-t="limits3">This is information from public sources, not legal or financial advice. The authority's own page, the Arabic text of a law and your signed contract prevail. None of the authorities named has reviewed or endorsed this work. The Arabic text was written by us and has not yet been read by a native speaker.</p>
+    <h3 data-t="whoTitle">Who made it</h3>
+    <p data-t="who"><a href="https://taza.ae/" target="_blank" rel="noopener">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>
+    <h3 data-t="moreTitle">More demos</h3>
+    <ul data-others="movein"></ul>
+  </div>
+</dialog>
+</body>
+</html>
