@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai, as small maps. The Taza octopus carries three trays: a palm-shaped island in the sea, a model city with a metro train, and a street map with a red pin." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai, as small maps. The Taza octopus carries three trays: a palm-shaped island in the sea, a model city with a metro train, and a street map with a red pin." width="100%"></a>
 </p>
 
 # taza-demos: Dubai, as small maps
@@ -78,11 +78,11 @@ and [metro and tram stations open, 2009 to 2026](figures/Dubai_Metro_and_Tram_st
   JavaScript and Python
 - [Dubai's islands](https://github.com/taza-ae/dubai-islands): man-made islands and reclaimed shores: dates, area
   and outlines measured from satellite pictures
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. See [taza.ae](https://taza.ae/), and what homes sell and rent for on
-[Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/), on [Dubai Islands](https://taza.ae/dubai/dubai-islands/) and in
-[Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/), where the Blue Line is planned to stop.
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. See [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme), and what homes sell and rent for on
+[Palm Jumeirah](https://taza.ae/dubai/palm-jumeirah/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme), on [Dubai Islands](https://taza.ae/dubai/dubai-islands/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme) and in
+[Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme), where the Blue Line is planned to stop.
 
 ## ملخص بالعربية
 
