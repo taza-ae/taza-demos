@@ -1,0 +1,103 @@
+:root{--hf:0px;--paper:#fffdf8;--stub:#f1ebde}
+:root[data-theme=dark]{--paper:#132b36;--stub:#0d212a}
+@media (min-width:640px){:root[data-hf]{--hf:52px}}      /* inside a Hugging Face page its name plate lies over the top */
+body{background:var(--land)}
+
+.stage{display:flex;flex-direction:column}
+.flow{flex:1;min-height:0;margin-top:calc(58px + var(--hf));overflow:auto;overscroll-behavior:contain;padding:2px 10px calc(20px + env(safe-area-inset-bottom));
+  display:flex;flex-direction:column;align-items:center;gap:14px}
+.flow>*{width:100%;max-width:640px;flex:none}
+
+.ask{padding:14px 16px 16px}
+h1{font-size:20px;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+:lang(ar) h1{letter-spacing:0}
+.lead{color:var(--soft);font-size:14px;line-height:1.4;margin:4px 0 12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+.field{margin-top:12px;min-width:0}
+.two .field{margin-top:0}
+details .two{margin-top:12px}
+label,.label{display:block;font-size:13.5px;font-weight:600;margin-bottom:5px}
+#form input:not([type=checkbox]),select{display:block;width:100%;min-width:0;height:46px;border-radius:12px;border:2px solid var(--line);background:var(--solid);color:var(--ink);
+  padding:0 12px;font:inherit;font-size:17px;font-weight:600;text-align:start}
+[dir=rtl] #form input:not([type=checkbox]){text-align:right}
+select{font-size:15px;font-weight:400}
+#form input:focus,select:focus{outline:none;border-color:var(--focus);box-shadow:0 0 0 3px color-mix(in srgb,var(--focus) 25%,transparent)}
+#form input[aria-invalid=true]{border-color:var(--accent)}
+.counts{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.counts button{height:42px;border-radius:10px;background:var(--wash);font-weight:600;font-size:16px}
+.counts button:hover{background:var(--line)}
+.counts button[aria-pressed=true]{background:var(--ink);color:var(--solid)}
+.ask .seg{display:flex}
+.ask .seg button{flex:1;padding:6px 8px;line-height:1.2;min-height:40px}
+.seg button[lang=ar]{font-size:17px}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:4px}
+summary{cursor:pointer;font-weight:600;font-size:14.5px;padding:8px 2px;border-radius:8px;min-height:40px;display:flex;align-items:center;gap:8px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:8px;height:8px;border-inline-end:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(-45deg);margin-inline:3px 5px;transition:transform .15s}
+[dir=rtl] summary::before{transform:rotate(45deg)}
+details[open] summary::before{transform:rotate(45deg)}
+[dir=rtl] details[open] summary::before{transform:rotate(-45deg)}
+.hint{font-size:13px;color:var(--soft);margin-top:6px}
+.check{display:flex;align-items:center;gap:10px;font-weight:400;font-size:14.5px;margin:12px 0 0;min-height:32px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--accent);flex:none}
+.say{color:var(--accent);font-weight:600;font-size:14px;margin-top:12px}
+
+.out{padding:0 2px}
+.sumline{font-size:15px;color:var(--soft)}
+.sumline b{color:var(--ink)}
+.parts{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:21px;line-height:1.25;color:var(--ink);font-weight:600;margin-bottom:3px}
+.parts>span{white-space:nowrap}
+.parts b{color:var(--accent)}
+.term{font-size:13.5px}
+.none{font-size:16px;color:var(--ink);padding:18px 0}
+.empty .span,.empty .acts,.empty .note{display:none}
+
+.span{margin:16px 13px 4px}
+.rail{position:relative;height:26px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 2px no-repeat}
+.rail i{position:absolute;top:0;width:26px;height:26px;margin-inline-start:-13px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;
+  font-style:normal;font-size:12.5px;box-shadow:0 0 0 2px var(--land)}
+.rail b{font-weight:600}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin:3px -13px 0}
+
+/* a paper slip with a stub: the date, the amount and its words. Not a picture of a cheque. */
+.slips{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:12px;margin-top:14px}
+.slip{display:grid;grid-template-columns:58px minmax(0,1fr);background:var(--paper);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.stub{background:var(--stub);border-inline-end:2px dashed var(--line);display:flex;flex-direction:column;align-items:center;padding-top:14px;gap:1px}
+.stub b{font-size:26px;line-height:1.1;color:var(--accent)}
+.stub span{font-size:12.5px;color:var(--soft)}
+.body{padding:11px 14px 12px;min-width:0}
+.slip h3{font-size:12.5px;font-weight:600;color:var(--soft);letter-spacing:.02em}
+:lang(ar) .slip h3{letter-spacing:0;font-size:13px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:6px 12px;flex-wrap:wrap;margin-top:3px}
+.date{font-weight:600;font-size:17px;line-height:1.25}
+.date small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.amt{font-weight:600;font-size:17px;line-height:1.25;border:1.5px solid var(--ink);border-radius:8px;padding:5px 10px;white-space:nowrap;background:var(--solid)}
+.w{display:flex;gap:10px;align-items:flex-end;border-bottom:1px dotted var(--faint);padding:8px 0 6px}
+.w p{flex:1;min-width:0;font-size:15px;line-height:1.4;overflow-wrap:anywhere}
+.w p[lang=ar]{font-size:16.5px;line-height:1.7}
+.copy{flex:none;font-size:12.5px;font-weight:600;color:var(--soft);border:1px solid var(--line);border-radius:8px;padding:0 9px;min-height:30px;min-width:52px;background:var(--solid)}
+.copy:hover{border-color:var(--accent);color:var(--ink)}
+.foot{font-size:12.5px;color:var(--soft);margin-top:8px}
+.moved{color:var(--accent);font-weight:600;white-space:nowrap}
+
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.acts button{border:1px solid var(--line);border-radius:10px;padding:0 14px;height:42px;font-size:14.5px;font-weight:600;background:var(--card)}
+.acts button:hover{border-color:var(--accent)}
+.note{font-size:13.5px;color:var(--soft);margin-top:12px;max-width:70ch}
+.note b{color:var(--ink)}
+
+@media (max-height:640px) and (max-width:899.9px){.lead{display:none} h1{margin-bottom:10px} .counts button{height:38px} .field{margin-top:10px}}
+@media (max-width:639.9px){:root[data-hf] .flow{padding-bottom:calc(66px + env(safe-area-inset-bottom))}}      /* Hugging Face's menu button, bottom right */
+
+/* wide screens: the form stays on one side, the slips scroll on the other */
+@media (min-width:900px){
+  .flow{margin-top:0;overflow:hidden;display:grid;grid-template-columns:396px minmax(0,1fr);gap:0 26px;padding:0 var(--pad);align-items:stretch}
+  .flow>*{max-width:none}
+  .ask{margin-block:20px;align-self:start;max-height:calc(100% - 40px);overflow:auto;overscroll-behavior:contain;padding:18px 20px 18px}
+  :root[data-hf][dir=rtl] .ask{margin-top:72px;max-height:calc(100% - 92px)}
+  h1{font-size:25px}
+  .lead{font-size:15px;margin-bottom:14px}
+  .out{margin-top:calc(66px + var(--hf));overflow:auto;overscroll-behavior:contain;padding:0 4px 26px;min-height:0}
+  :root[data-hf][dir=rtl] .out{margin-top:66px}
+  .parts{font-size:26px}
+}

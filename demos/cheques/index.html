@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dubai rent cheques: dates, amounts and words</title>
+<meta name="description" content="Split a Dubai rent into 1 to 12 cheques: the dates, amounts that add up to the fils, and each amount in English and Arabic words. Works in your browser.">
+<meta property="og:title" content="Dubai rent cheques: dates, amounts and words">
+<meta property="og:description" content="Split a Dubai rent into 1 to 12 cheques: dates, amounts, and each amount in English and Arabic words.">
+<meta property="og:image" content="https://taza-ae-dubai-rent-cheques.static.hf.space/cover.jpg">
+<link rel="icon" href="shared/icon.svg" type="image/svg+xml">
+<link rel="preload" href="shared/fonts/ibm-plex-sans-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="stage">
+  <div class="bar">
+    <button class="pill" id="info" data-t="aboutBtn">About</button>
+    <button class="pill" id="lang" lang="ar">العربية</button>
+    <button class="icon" id="theme" data-label="themeBtn" aria-label="Light or dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"></svg></button>
+  </div>
+
+  <div class="flow" id="flow">
+    <section class="card ask">
+      <h1 data-t="h1">A Dubai rent, split into cheques</h1>
+      <p class="lead" data-t="lead">Type the rent, the first day and the number of cheques. You get the dates, amounts that add up to the fils, and each amount in English and Arabic words.</p>
+      <form id="form" autocomplete="off" novalidate>
+        <div class="two">
+          <div class="field"><label for="rent" data-t="rentLabel">Rent for the whole term, AED</label>
+            <input id="rent" dir="ltr" inputmode="decimal" enterkeyhint="done" spellcheck="false" value="120,000" aria-describedby="say"></div>
+          <div class="field"><label for="start" data-t="startLabel">Tenancy starts</label>
+            <input id="start" type="date" dir="ltr" aria-describedby="say"></div>
+        </div>
+        <div class="field" role="group" aria-labelledby="countLabel"><span class="label" id="countLabel" data-t="countLabel">Number of cheques</span>
+          <div class="counts" id="counts"></div></div>
+        <div class="field" role="group" aria-labelledby="weekendLabel"><span class="label" id="weekendLabel" data-t="weekendLabel">A date that falls on a weekend</span>
+          <div class="seg" data-key="weekend">
+            <button type="button" data-v="keep" aria-pressed="true" data-t="wKeep">Stays</button>
+            <button type="button" data-v="next" aria-pressed="false" data-t="wNext">Next working day</button>
+            <button type="button" data-v="previous" aria-pressed="false" data-t="wPrev">Working day before</button>
+          </div></div>
+        <details id="more">
+          <summary data-t="moreSet">More settings</summary>
+          <div class="two">
+            <div class="field"><label for="term" data-t="termLabel">Term, months</label>
+              <input id="term" type="number" dir="ltr" min="1" max="24" step="1" value="12" inputmode="numeric" aria-describedby="say"></div>
+            <div class="field"><label for="deposit" data-t="depositLabel">Security deposit, AED</label>
+              <input id="deposit" dir="ltr" inputmode="decimal" spellcheck="false" aria-describedby="depositHint say"></div>
+          </div>
+          <p class="hint" id="depositHint" data-t="depositHint">The deposit is optional. It gets its own card.</p>
+          <div class="field"><label for="wdays" data-t="daysLabel">Weekend days</label>
+            <select id="wdays">
+              <option value="6,7" data-t="days67">Saturday and Sunday (UAE federal weekend)</option>
+              <option value="5,6,7" data-t="days567">Friday to Sunday</option>
+              <option value="5,6" data-t="days56">Friday and Saturday</option>
+              <option value="7" data-t="days7">Sunday only</option>
+            </select></div>
+          <div class="field" role="group" aria-labelledby="roundLabel"><span class="label" id="roundLabel" data-t="roundLabel">Odd dirhams and fils go on</span>
+            <div class="seg" data-key="rounding">
+              <button type="button" data-v="first" aria-pressed="true" data-t="rFirst">The first cheque</button>
+              <button type="button" data-v="last" aria-pressed="false" data-t="rLast">The last cheque</button>
+            </div></div>
+          <label class="check"><input type="checkbox" id="whole" checked><span data-t="wholeLabel">Other cheques in whole dirhams</span></label>
+          <div class="field" role="group" aria-labelledby="endLabel"><span class="label" id="endLabel" data-t="endLabel">A tenancy that starts on a month's last day</span>
+            <div class="seg" data-key="monthEnd">
+              <button type="button" data-v="clamp" aria-pressed="true" data-t="eClamp">Same day number</button>
+              <button type="button" data-v="keep" aria-pressed="false" data-t="eKeep">Always the last day</button>
+            </div></div>
+          <div class="field" role="group" aria-labelledby="spellLabel"><span class="label" id="spellLabel" data-t="spellLabel">Arabic spelling of hundred</span>
+            <div class="seg" data-key="hundred">
+              <button type="button" data-v="مائة" aria-pressed="true" lang="ar">مائة</button>
+              <button type="button" data-v="مئة" aria-pressed="false" lang="ar">مئة</button>
+            </div></div>
+          <p class="hint" data-t="spellHint">UAE laws and most bank forms use «مائة». The language academies prefer «مئة».</p>
+          <label class="check"><input type="checkbox" id="useand" checked><span data-t="andLabel">British style in English: one hundred and five</span></label>
+        </details>
+      </form>
+      <p class="say" id="say" role="alert" hidden></p>
+    </section>
+
+    <section class="out" id="out" aria-labelledby="outTitle">
+      <h2 class="sr" id="outTitle" data-t="outTitle">The cheques</h2>
+      <div class="sumline" id="sum" role="status"></div>
+      <div class="span" id="span" role="img"></div>
+      <ol class="slips" id="rows"></ol>
+      <div class="acts" id="acts">
+        <button type="button" id="csv" data-t="csvBtn">Download CSV</button>
+        <button type="button" id="ics" data-t="icsBtn">Add to calendar</button>
+      </div>
+      <p class="note" data-t="bankNote"><b>Your bank's own rules on writing cheques come first.</b> This page gives the arithmetic and the words only.</p>
+      <p class="note" data-t="arNote">The Arabic words have not yet been read by a native speaker. Check them with your bank or a native speaker before you copy them onto a real cheque.</p>
+    </section>
+  </div>
+</main>
+
+<dialog id="about" aria-labelledby="ah">
+  <button class="close" data-label="closeBtn" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="about">
+    <h2 id="ah" data-t="aboutTitle">What you are looking at</h2>
+    <p data-t="about1">A rent for the whole term split into 1 to 12 cheques. If the cheques divide the term into whole months, each falls on the start's day of the month, counted from the start each time. If they do not, they are spread evenly by days.</p>
+    <p data-t="about2">Each cheque gets the same whole-dirham amount. The rest, always less than one dirham per cheque, goes on the first or the last cheque, and the sum is checked on every change. A day that a month lacks becomes that month's last day.</p>
+    <p data-t="about3">A cheque that falls on a weekend can move to the next or the previous working day. Public holidays are not known: in the UAE several follow moon sighting and are announced shortly before.</p>
+    <h3 data-t="lawTitle">What the law says</h3>
+    <p data-t="law1">Dubai's tenancy law sets no number of rent cheques: Article 12 of Law No. 26 of 2007 leaves the payment dates to the contract, and only when there is no agreement is the rent paid in four equal instalments a year, in advance. This is a short summary of an official text, not legal advice.</p>
+    <h3 data-t="wordsTitle">The words on a cheque</h3>
+    <p data-t="words1">In Arabic the whole amount is written as on a cheque: in the nominative, largest part first, between «فقط» and «لا غير». UAE laws and most bank forms spell the hundred «مائة»; the language academies prefer «مئة».</p>
+    <p data-t="words2"><b>The Arabic words have not yet been read by a native speaker.</b> They follow published grammar and UAE examples, each rule with its source, but check them with your bank or a native speaker before you copy them onto a real cheque. The cases to check are listed in <a href="https://github.com/taza-ae/dubai-rent-cheques/blob/main/ARABIC-REVIEW.md" target="_blank" rel="noopener">ARABIC-REVIEW.md</a>.</p>
+    <p data-t="words3"><b>Your bank's own rules on writing cheques come first.</b> The page gives the arithmetic and the words; how they go on a cheque is your bank's and your cheque book's business. The cards are not pictures of a cheque: no bank name, no signature, no account or cheque number.</p>
+    <h3 data-t="dataTitle">Where it comes from</h3>
+    <p data-t="data1">The dates, amounts and words are worked out in your browser by our open library <a href="https://github.com/taza-ae/dubai-rent-cheques" target="_blank" rel="noopener">dubai-rent-cheques</a>, tested on 3,360 amounts in words and 47 schedules. What you type is not sent anywhere. Amounts in words are for UAE dirhams and fils only, up to 999,999,999,999.99.</p>
+    <h3 data-t="whoTitle">Who made it</h3>
+    <p data-t="who"><a href="https://taza.ae/" target="_blank" rel="noopener">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>
+    <h3 data-t="moreTitle">More demos</h3>
+    <ul data-others="cheques"></ul>
+  </div>
+</dialog>
+</body>
+</html>
