@@ -76,8 +76,8 @@ and [metro and tram stations open, 2009 to 2026](figures/Dubai_Metro_and_Tram_st
   with its dates, monthly trips per station
 - [makani](https://github.com/taza-ae/makani): Dubai Makani numbers to coordinates and back, offline, for
   JavaScript and Python
-- [Dubai's islands](https://github.com/taza-ae/dubai-islands): man-made islands and reclaimed shores: dates, area
-  and outlines measured from satellite pictures
+- [Dubai SQL Explorer](https://github.com/taza-ae/dubai-sql-explorer): SQL in the browser over the open tables of
+  this library, with ready questions to start from
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. See [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme), and what homes sell and rent for on
