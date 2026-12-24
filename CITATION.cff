@@ -4,13 +4,14 @@ type: software
 title: "taza-demos: Dubai, as small maps"
 abstract: >-
   Three static web maps of Dubai: a finder for Makani address numbers, the coastline year by year since 1984, and the
-  metro network from 2009 to the planned Blue Line with trips per station. English and Arabic, light and dark.
+  metro network from 2009 to the planned Blue Line with trips per station. Four small tools: sun on each side of a home, costs
+  before the keys, rent cheques and the property rules of the seven emirates. English and Arabic, light and dark.
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.1"
-date-released: "2026-12-17"
+version: "1.1.0"
+date-released: "2026-12-24"
 url: "https://github.com/taza-ae/taza-demos"
 repository-code: "https://github.com/taza-ae/taza-demos"
 doi: "10.5281/zenodo.25319454"

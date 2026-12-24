@@ -6,8 +6,10 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319454.svg)](https://doi.org/10.5281/zenodo.25319454)
 
-Three small live maps of Dubai: find the place behind a Makani address number, watch the coast change since 1984, and
-see the metro grow from 2009 to the planned Blue Line. Plain static files, English and Arabic, light and dark.
+Interactive maps of Dubai and small home calculators that run in the browser. Three maps: find the place behind a Makani
+address number, watch the coast change since 1984, and see the metro grow from 2009 to the planned Blue Line. Four tools:
+sun on each side of a home, costs before the keys, rent cheques, and the property rules of the seven emirates. Plain
+static files, English and Arabic, light and dark.
 
 **[Makani finder](https://huggingface.co/spaces/taza-ae/makani-finder)** · **[Coastline through time](https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time)** · **[The metro as it grew](https://huggingface.co/spaces/taza-ae/dubai-metro-timeline)** · [Ten facts](FACTS.md) · [How to credit](#how-to-credit)
 

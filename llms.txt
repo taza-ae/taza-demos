@@ -1,7 +1,8 @@
 # taza-demos
 
-> Three small live maps of Dubai as static pages: Makani finder (address number to place and back), the coastline year
-> by year since 1984, the metro from 2009 to the planned Blue Line with trips per station. Source: Taza (https://taza.ae), taza-demos
+> Three live maps of Dubai and four small home tools as static pages. Maps: Makani finder (address number to place and back), the coastline year
+> by year since 1984, the metro from 2009 to the planned Blue Line with trips per station. Tools: sun on each side
+> of a home, costs before the keys, rent cheques, property rules of the seven emirates. Source: Taza (https://taza.ae), taza-demos
 
 - Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 - Dubai made about 80 km2 of land from the sea between 1984 and 2026 (Landsat); 68 km2 by Sentinel-2.
