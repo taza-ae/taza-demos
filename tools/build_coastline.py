@@ -6,6 +6,8 @@ Input: the public dataset https://github.com/taza-ae/dubai-coastline, rebuilt on
 
   COAST_REPO=../dubai-coastline COAST_CACHE=../dubai-coastline/cache python tools/build_coastline.py
 
+  python tools/build_coastline.py --tables      only the figures and the zone boxes, when the shorelines have not changed
+
 Idea: instead of 42 maps, keep one picture in which every 10 m pixel carries a code, and a short table
 that says what the code means: what the pixel was in 1984 and the year or two in which it changed.
 
@@ -152,21 +154,31 @@ def zones():
     return out
 
 
-def main():
-    code, table = codes()
-    tf, w, h = B.grid(10)
-    rows, cols, index, tiles = pack(code)
+def figures():
     series = {}
     with open(os.path.join(REPO, "land_added.csv")) as f:
         for r in csv.DictReader(f):
             s = series.setdefault(r["zone"], {"landsat": [], "sentinel2": []})
             s["landsat" if r["source"] == "Landsat" else "sentinel2"].append(float(r["land_added_km2"]))
     assert all(len(s["landsat"]) == len(YEARS) and len(s["sentinel2"]) == 10 for s in series.values())
+    return series
+
+
+def main():
+    if "--tables" in sys.argv:
+        path = os.path.join(OUT, "coast.json")
+        meta = json.load(open(path))
+        meta["series"], meta["zones"] = figures(), zones()
+        json.dump(meta, open(path, "w"), separators=(",", ":"))
+        return print("zones", len(meta["zones"]))
+    code, table = codes()
+    tf, w, h = B.grid(10)
+    rows, cols, index, tiles = pack(code)
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "coast.bin"), "wb") as f:
         f.write(gzip.compress(tiles.tobytes(), 9, mtime=0))
     json.dump({"x0": tf.c, "y0": tf.f, "res": 10, "width": w, "height": h, "tile": TILE, "rows": rows, "cols": cols,
-               "layers": len(tiles), "index": index, "table": table, "years": YEARS, "series": series, "zones": zones()},
+               "layers": len(tiles), "index": index, "table": table, "years": YEARS, "series": figures(), "zones": zones()},
               open(os.path.join(OUT, "coast.json"), "w"), separators=(",", ":"))
     print("codes", len(table) // 3, "tiles", len(tiles), "bytes", os.path.getsize(os.path.join(OUT, "coast.bin")))
 

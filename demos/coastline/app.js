@@ -20,6 +20,7 @@ const ZONES = {
   "jebel-ali-port": { at: [22300, 34300], a: 0 },
   "port-rashid-maritime-city": { at: [38200, 9700], a: 1 },
   "jumeirah-bay": { at: [35300, 15900], a: 1, far: 34 },
+  "naia-island": { at: [31500, 20300], a: 1, far: 34 },
   "dubai-harbour": { at: [24700, 30100], a: 1 },
   bluewaters: { at: [23900, 31600], a: 1 },
   "creek-extension-and-canal": { at: [41200, 20400], a: 0.5 },
@@ -42,10 +43,10 @@ let year = LAST, from = FIRST, two = false, playing = 0, film = null;
 const canvas = $("#map"), A = $("#a"), B = $("#b");
 const labels = [];
 for (const id of ids) {
-  const el = Object.assign(document.createElement("div"), { className: "maplabel" });
+  const el = Object.assign(document.createElement("div"), { className: "maplabel off" });
   labels.push({ id, el, x: ZONES[id].at[0], y: ZONES[id].at[1], anchor: ZONES[id].a, far: ZONES[id].far });
 }
-for (const [id, p] of Object.entries(TOWNS)) labels.push({ town: id, el: Object.assign(document.createElement("div"), { className: "maplabel " + (id === "gulf" ? "gulf" : "town") }), x: p[0], y: p[1], far: id === "gulf" ? 1e9 : 75 });
+for (const [id, p] of Object.entries(TOWNS)) labels.push({ town: id, el: Object.assign(document.createElement("div"), { className: "maplabel off " + (id === "gulf" ? "gulf" : "town") }), x: p[0], y: p[1], far: id === "gulf" ? 1e9 : 75 });
 $("#labels").append(...labels.map((l) => l.el));
 $("#zones").innerHTML = ids.map((id) => `<li><button data-z="${id}"><span></span><b class="num"></b><i></i></button></li>`).join("");
 const rows = $$("#zones button");
