@@ -2,6 +2,7 @@
 """Put the public dubai-metro tables and a simplified 2026 shoreline into two small files for the metro demo.
 
   METRO_REPO=../dubai-metro COAST_REPO=../dubai-coastline COAST_CACHE=... python tools/build_metro.py
+  python tools/build_metro.py --tables      only the stations and trips, when the shoreline has not changed
 """
 import csv, json, os, sys
 import numpy as np
@@ -123,6 +124,8 @@ def main():
     totals = [[int(r["year"]), int(r["rta_published_riders"])] for r in table("ridership/rta_published_totals.csv") if r["mode"] == "metro"]
     json.dump({"stations": stations(), "lines": lines(), "rta": totals}, open(os.path.join(OUT, "metro.json"), "w", encoding="utf-8"),
               ensure_ascii=False, separators=(",", ":"))
+    if "--tables" in sys.argv:
+        return print("metro.json", os.path.getsize(os.path.join(OUT, "metro.json")))
     json.dump({"unit": 2, "rings": shore()}, open(os.path.join(OUT, "shore.json"), "w"), separators=(",", ":"))
     for n in ("metro.json", "shore.json"):
         print(n, os.path.getsize(os.path.join(OUT, n)))

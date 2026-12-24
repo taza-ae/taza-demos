@@ -52,6 +52,25 @@ class Data(unittest.TestCase):
         for x in s:
             self.assertTrue(x["en"] and x["ar"])
 
+    def test_metro_months_are_whole(self):
+        """December 2023 once stood at a third at 23 stations, cut off in the source. January 2024 is the yardstick."""
+        s = json.loads(read("demos", "metro", "data", "metro.json"))["stations"]
+        dec, jan = 5 * 12 + 11, 6 * 12
+        pairs = [(x["id"], x["m"][dec], x["m"][jan]) for x in s if x["mode"] == "metro" and x.get("open")]
+        self.assertEqual(len(pairs), 53)
+        for name, a, b in pairs:
+            self.assertGreater(a, 0.7 * b, name)
+
+    def test_coastline_zones_have_a_place_and_a_name(self):
+        meta = json.loads(read("demos", "coastline", "data", "coast.json"))
+        app, (en, ar) = read("demos", "coastline", "app.js"), read("demos", "coastline", "words.js").split("\n  ar: {")
+        self.assertIn("naia-island", meta["zones"])
+        self.assertEqual(set(meta["zones"]) | {"all"}, set(meta["series"]))
+        listed = app.split("const ZONES = {")[1].split("\n};")[0]
+        for z in meta["zones"]:
+            for text in (listed, en, ar):
+                self.assertRegex(text, rf'"?{z}"?: ', z)
+
     def test_coastline_unpacks(self):
         meta = json.loads(read("demos", "coastline", "data", "coast.json"))
         raw = Path(ROOT, "demos", "coastline", "data", "coast.bin").read_bytes()
