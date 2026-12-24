@@ -68,7 +68,7 @@ h1{font-size:26px;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
   .lead{font-size:13px;margin-top:3px;line-height:1.35}
   .year{font-size:58px;margin-top:8px;margin-inline-start:-2px}
   .sum{font-size:14px;margin-top:2px}
-  .event{font-size:13px;margin-top:8px;max-width:30ch;line-height:1.35}
+  .event{font-size:13px;margin-top:8px;max-width:204px;line-height:1.35}
   .event time{font-size:12px}
   .side{inset-inline:0!important;left:0!important;right:0!important;width:auto;bottom:calc(106px + env(safe-area-inset-bottom));padding:0;background:none;box-shadow:none}
   .side h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

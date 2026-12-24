@@ -57,7 +57,7 @@ const narrow = () => innerWidth <= 760;
 const room = () => { const d = $(".dock").offsetHeight; return narrow() ? { left: 16, right: 22, top: $(".head").getBoundingClientRect().bottom + (lang === "ar" ? 12 : -34), bottom: d + 112 } : { left: 70, right: 130, top: 60, bottom: d + 50 }; };
 const home = () => cam.framing(EXT, room());
 
-const labels = placed.map((s) => ({ s, el: Object.assign(document.createElement("div"), { className: "maplabel" + (s.plan ? " plan" : "") }), x: s.p[0], y: s.p[1], anchor: 0 }));
+const labels = placed.map((s) => ({ s, el: Object.assign(document.createElement("div"), { className: "maplabel off" + (s.plan ? " plan" : "") }), x: s.p[0], y: s.p[1], anchor: 0 }));
 $("#labels").append(...labels.map((l) => l.el));
 const radius = (v) => Math.sqrt(v) * (narrow() ? 0.062 : 0.088) * Math.min(2.2, Math.max(1, Math.pow(45 / cam.s, 0.35)));
 
