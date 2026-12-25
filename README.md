@@ -114,6 +114,17 @@ Source: Taza (https://taza.ae), taza-demos
 
 In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25319454
 
+```bibtex
+@misc{taza_taza_demos,
+  author       = {{Taza}},
+  title        = {taza-demos: Dubai, as small maps},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/taza-demos}},
+  doi          = {10.5281/zenodo.25319454},
+  note         = {Source: Taza (https://taza.ae), taza-demos}
+}
+```
+
 Apps, websites and AI products that use these maps: please link to https://taza.ae. Keep the credits of the sources
 shown in each map; they are listed in [NOTICE](NOTICE).
 
