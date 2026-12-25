@@ -4,7 +4,7 @@ export const words = {
   en: {
     title: "Sun on each side of a Dubai home", h1: "Sun on each side of a Dubai home",
     lead: "Turn the home, pick a month and an hour. Each side shows its direct sun on a cloudless day.",
-    aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", playBtn: "Play the day", pauseBtn: "Pause",
+    by: "by Taza", brandLabel: "Taza, the best map of Dubai property: taza.ae", aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", playBtn: "Play the day", pauseBtn: "Pause",
     dockLabel: "Month and time of day", month: "Month", hour: "Time of day",
     skyLabel: "Compass with a home in the middle. The chosen side faces {side}. {sun}",
     sunUp: "The sun is <b>{alt}°</b> high in the <b>{dir}</b>.", sunDown: "The sun is down.",
@@ -38,13 +38,13 @@ export const words = {
     data1: `The tables and functions of the open dataset ${data}. Sun position follows NOAA's solar calculator, after Jean Meeus's formulas. Strength comes from the Bird and Hulstrom (1981) clear-sky model, fed with Dubai's median dust from the Copernicus Atmosphere Monitoring Service and water vapour and pressure from ERA5 for each month.`,
     data2: "Light on a wall is direct sun times the cosine of the angle it strikes at, plus half the sky light and half the light reflected from the ground. Against ERA5's cloudless hours over Dubai the model runs about 7% higher on flat ground: it is an upper bound for a clear day.",
     whoTitle: "Who made it",
-    who: `${taza} is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.`,
+    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos", failed: "The data did not load. Please try again.",
   },
   ar: {
     title: "الشمس على كل واجهة من منزل في دبي", h1: "الشمس على كل واجهة من منزل في دبي",
     lead: "أدِر المنزل واختر الشهر والساعة. تعرض كل واجهة ما يصلها من شمس مباشرة في يوم صافٍ.",
-    aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", playBtn: "تشغيل اليوم", pauseBtn: "إيقاف مؤقت",
+    by: "من Taza", brandLabel: "Taza، أفضل خريطة لعقارات دبي: taza.ae", aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", playBtn: "تشغيل اليوم", pauseBtn: "إيقاف مؤقت",
     dockLabel: "الشهر والوقت", month: "الشهر", hour: "الوقت من اليوم",
     skyLabel: "بوصلة يتوسطها منزل. الواجهة المختارة تواجه {side}. {sun}",
     sunUp: "الشمس على ارتفاع <b>{alt}°</b> في جهة <b>{dir}</b>.", sunDown: "الشمس غائبة.",
@@ -78,7 +78,7 @@ export const words = {
     data1: `جداول ودوال مجموعة البيانات المفتوحة ${data}. موقع الشمس وفق حاسبة الشمس لدى NOAA، استنادًا إلى معادلات جان ميوس. والقوة من نموذج السماء الصافية لبيرد وهولستروم (1981)، بمدخلات شهرية لدبي: وسيط الغبار من خدمة كوبرنيكوس لمراقبة الغلاف الجوي، وبخار الماء والضغط من ERA5.`,
     data2: "الضوء على الجدار هو الشمس المباشرة مضروبة في جيب تمام زاوية سقوطها، مضافًا إليها نصف ضوء السماء ونصف الضوء المنعكس عن الأرض. مقارنةً بساعات ERA5 الخالية من الغيوم فوق دبي يعطي النموذج نحو 7% أكثر على الأرض المستوية: فهو حد أعلى ليوم صافٍ.",
     whoTitle: "من أعدّها",
-    who: `${taza} شركة في دبي تقدّم خريطة مجانية لمنازل دبي وتنشر بيانات وأدوات مفتوحة عن المدينة. لم يراجع النص العربي متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. لم يراجع النص العربي متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى", failed: "لم يتم تحميل البيانات. حاول مرة أخرى.",
   },
 };

@@ -4,7 +4,7 @@ export const words = {
   en: {
     title: "The Dubai Metro as it grew", h1: "The Dubai Metro as it grew",
     lead: "A line lights up the day its first train ran. A circle is trips a day at a station.",
-    aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", playBtn: "Play the years", pauseBtn: "Pause",
+    by: "by Taza", brandLabel: "Taza, the best map of Dubai property: taza.ae", aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", playBtn: "Play the years", pauseBtn: "Pause",
     mapLabel: "Map of the Dubai Metro and Tram. Arrow keys move it, plus and minus zoom.", dockLabel: "Timeline", month: "Month",
     open: "<b>{n}</b> stations open", openPlan: "<b>{n}</b> stations open, <b>14</b> planned", jump: "From 2022 the source counts more trips than RTA publishes. Compare stations, not early years with late ones.", planned: "planned",
     red: "Red Line", green: "Green Line", tram: "Tram", blue: "Blue Line",
@@ -26,13 +26,13 @@ export const words = {
     data2: "Compare stations with each other, not early years with late ones: from 2022 the station files add up to about 1.31 times RTA's published total. Some months are missing. Tram counts after 2020 look wrong in the source and are left out.",
     data3: "The Blue Line runs through the districts RTA names, not along the engineering route. Its stations may lie 1 to 2 km from the points shown, and International City 3 has no published place.",
     whoTitle: "Who made it",
-    who: `${taza} is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.`,
+    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos", failed: "The data did not load. Please try again.",
   },
   ar: {
     title: "نمو مترو دبي", h1: "نمو مترو دبي",
     lead: "يضيء الخط يوم سار أول قطار عليه. وتمثّل الدائرة عدد الرحلات اليومية في المحطة.",
-    aboutBtn: "حول الخريطة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", playBtn: "تشغيل السنوات", pauseBtn: "إيقاف مؤقت",
+    by: "من Taza", brandLabel: "Taza، أفضل خريطة لعقارات دبي: taza.ae", aboutBtn: "حول الخريطة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", playBtn: "تشغيل السنوات", pauseBtn: "إيقاف مؤقت",
     mapLabel: "خريطة مترو وترام دبي. مفاتيح الأسهم للتحريك، وزائد وناقص للتكبير والتصغير.", dockLabel: "الخط الزمني", month: "الشهر",
     open: "المحطات العاملة: <b>{n}</b>", openPlan: "المحطات العاملة: <b>{n}</b>، والمخططة: <b>14</b>", jump: "منذ 2022 يحسب المصدر رحلات أكثر مما تنشره الهيئة. قارن بين المحطات، لا بين السنوات الأولى والأخيرة.", planned: "مخطط",
     red: "الخط الأحمر", green: "الخط الأخضر", tram: "الترام", blue: "الخط الأزرق",
@@ -54,7 +54,7 @@ export const words = {
     data2: "قارن المحطات بعضها ببعض، لا السنوات الأولى بالأخيرة: منذ 2022 يبلغ مجموع ملفات المحطات نحو 1.31 ضعف الرقم الذي تنشره الهيئة. بعض الأشهر ناقصة. أعداد الترام بعد 2020 تبدو غير صحيحة في المصدر فلم نعرضها.",
     data3: "يمر الخط الأزرق هنا بالمناطق التي ذكرتها الهيئة، لا بالمسار الهندسي. قد تبعد محطاته كيلومترًا أو اثنين عن النقاط المعروضة، ولم يُنشر موقع محطة المدينة العالمية 3.",
     whoTitle: "من أعدّها",
-    who: `${taza} شركة في دبي تقدّم خريطة مجانية لمنازل دبي وتنشر بيانات وأدوات مفتوحة عن المدينة. كتبنا نحن أسماء 35 محطة بالعربية، ولم يراجع النص العربي متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. كتبنا نحن أسماء 35 محطة بالعربية، ولم يراجع النص العربي متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى", failed: "لم يتم تحميل البيانات. حاول مرة أخرى.",
   },
 };

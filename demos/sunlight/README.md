@@ -53,7 +53,7 @@ and for the outside of a wall, not the heat inside a room. The Arabic text has n
 
 ## Who made it
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. [taza.ae](https://taza.ae/)
+[Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. [What we do for you](https://taza.ae/about/)
 
 Source code of this Space: [github.com/taza-ae/taza-demos](https://github.com/taza-ae/taza-demos) (MIT).
 

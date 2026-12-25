@@ -1,7 +1,7 @@
 export const words = {
   en: {
     title: "Dubai's coastline through time", h1: "Dubai's coastline through time", lead: "Every colour is land that was sea in 1984.", leadTwo: "What became land, and what became water.",
-    aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", playBtn: "Play the years", pauseBtn: "Pause",
+    by: "by Taza", brandLabel: "Taza, the best map of Dubai property: taza.ae", aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", playBtn: "Play the years", pauseBtn: "Pause",
     mapLabel: "Map of Dubai's coast. Arrow keys move it, plus and minus zoom.", dockLabel: "Timeline",
     oneYear: "Year", fromYear: "Earlier year", toYear: "Later year", one: "One year", two: "Compare two",
     zonesTitle: "Land added, km²", sumOne: "<b>{n} km²</b> of land made from the sea so far", none: "No new land to speak of yet",
@@ -19,12 +19,12 @@ export const words = {
     data2: "The map itself is smoothed for viewing: each spot keeps one or two years of change, and changes under 0.8 hectares are left out. Breakwaters and beaches count as land. 1985 has no clear picture. This is not a survey.",
     credit: "Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus Sentinel data (2017–2026).",
     whoTitle: "Who made it",
-    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.",
+    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.",
     moreTitle: "More demos",
   },
   ar: {
     title: "ساحل دبي عبر الزمن", h1: "ساحل دبي عبر الزمن", lead: "كل لون هو أرض كانت بحرًا في عام 1984.", leadTwo: "ما صار أرضًا وما صار ماءً.",
-    aboutBtn: "حول الخريطة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", playBtn: "تشغيل السنوات", pauseBtn: "إيقاف مؤقت",
+    by: "من Taza", brandLabel: "Taza، أفضل خريطة لعقارات دبي: taza.ae", aboutBtn: "حول الخريطة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", playBtn: "تشغيل السنوات", pauseBtn: "إيقاف مؤقت",
     mapLabel: "خريطة ساحل دبي. مفاتيح الأسهم للتحريك، وزائد وناقص للتكبير والتصغير.", dockLabel: "الخط الزمني",
     oneYear: "السنة", fromYear: "السنة الأقدم", toYear: "السنة الأحدث", one: "سنة واحدة", two: "مقارنة سنتين",
     zonesTitle: "الأرض المضافة، كم²", sumOne: "<b>{n} كم²</b> من الأرض أُخذت من البحر حتى الآن", none: "لا أرض جديدة تُذكر بعد",
@@ -42,7 +42,7 @@ export const words = {
     data2: "الخريطة نفسها مبسّطة للعرض: تحتفظ كل نقطة بسنة تغيّر واحدة أو سنتين، وحُذفت التغيّرات الأصغر من 0.8 هكتار. تُحسب كواسر الأمواج والشواطئ أرضًا. لا توجد صورة واضحة لعام 1985. هذه ليست خريطة مساحية رسمية.",
     credit: "صور لاندسات مقدّمة من هيئة المسح الجيولوجي الأمريكية. تحتوي على بيانات كوبرنيكوس سنتينل معدّلة (2017–2026).",
     whoTitle: "من أعدّها",
-    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a> شركة في دبي تقدّم خريطة مجانية لمنازل دبي وتنشر بيانات وأدوات مفتوحة عن المدينة. النص العربي لم يراجعه متحدث أصلي بعد.",
+    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a>: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. النص العربي لم يراجعه متحدث أصلي بعد.",
     moreTitle: "تجارب أخرى",
   },
 };

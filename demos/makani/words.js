@@ -4,7 +4,7 @@ export const words = {
   en: {
     title: "Makani finder: a Dubai address number on the map", h1: "Makani finder",
     lead: "Building entrances in Dubai carry a ten-digit number. Type one, or tap the map to read the number of any spot.",
-    aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", qLabel: "Makani number or coordinates", go: "Find", try: "Try",
+    by: "by Taza", brandLabel: "Taza, the best map of Dubai property: taza.ae", aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", qLabel: "Makani number or coordinates", go: "Find", try: "Try",
     exOne: "Burj Khalifa", exTwo: "one number, two places", how: "Show how the number works", howOff: "Back to the place",
     mapLabel: "Map. Arrow keys move it, plus and minus zoom, Enter reads the number at the centre.",
     east: "metres east", north: "metres north", eastLine: "{n} m east", northLine: "{n} m north",
@@ -23,13 +23,13 @@ export const words = {
     data1: `The sums are done by our open library ${A("https://github.com/taza-ae/makani", "makani")} for JavaScript and Python. Checked against 1,761 of the Municipality's own points, it lands within 1.3&nbsp;m.`,
     data2: `The map is drawn from ${A("https://openfreemap.org", "OpenFreeMap")} tiles with data by ${A("https://www.openstreetmap.org/copyright", "OpenStreetMap")} contributors. Your browser loads these tiles from OpenFreeMap (${A("https://openfreemap.org/privacy/", "its privacy page")}). What you type is not sent anywhere. Dubai Municipality has not reviewed this page.`,
     whoTitle: "Who made it",
-    who: `${taza} is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.`,
+    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos",
   },
   ar: {
     title: "الباحث عن مكاني: رقم العنوان في دبي على الخريطة", h1: "الباحث عن مكاني",
     lead: "تحمل مداخل المباني في دبي رقمًا من عشر خانات. اكتب رقمًا، أو انقر على الخريطة لتقرأ رقم أي نقطة.",
-    aboutBtn: "حول الخريطة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", qLabel: "رقم مكاني أو الإحداثيات", go: "بحث", try: "جرّب",
+    by: "من Taza", brandLabel: "Taza، أفضل خريطة لعقارات دبي: taza.ae", aboutBtn: "حول الخريطة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", qLabel: "رقم مكاني أو الإحداثيات", go: "بحث", try: "جرّب",
     exOne: "برج خليفة", exTwo: "رقم واحد ومكانان", how: "كيف يعمل الرقم؟", howOff: "العودة إلى المكان",
     mapLabel: "خريطة. مفاتيح الأسهم للتحريك، وزائد وناقص للتكبير والتصغير، وزر الإدخال لقراءة رقم الوسط.",
     east: "متر شرقًا", north: "متر شمالًا", eastLine: "{n} متر شرقًا", northLine: "{n} متر شمالًا",
@@ -48,7 +48,7 @@ export const words = {
     data1: `تُجري الحساب مكتبتنا المفتوحة ${A("https://github.com/taza-ae/makani", "makani")} للغتي JavaScript وPython. عند مقارنتها مع 1,761 نقطة من نقاط البلدية كان الفرق أقل من 1.3 متر.`,
     data2: `الخريطة مرسومة من مربعات ${A("https://openfreemap.org", "OpenFreeMap")} ببيانات المساهمين في ${A("https://www.openstreetmap.org/copyright", "OpenStreetMap")}. يحمّل متصفحك هذه المربعات من OpenFreeMap (${A("https://openfreemap.org/privacy/", "سياسة الخصوصية")}). ما تكتبه لا يُرسل إلى أي مكان. لم تراجع بلدية دبي هذه الصفحة.`,
     whoTitle: "من أعدّها",
-    who: `${taza} شركة في دبي تقدّم خريطة مجانية لمنازل دبي وتنشر بيانات وأدوات مفتوحة عن المدينة. النص العربي لم يراجعه متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. النص العربي لم يراجعه متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى",
   },
 };

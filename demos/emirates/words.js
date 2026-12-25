@@ -4,7 +4,7 @@ export const words = {
   en: {
     title: "Property rules of the seven emirates", h1: "Property rules of the seven emirates",
     lead: "Most property rules in the UAE are set by each emirate. Pick a question and read the seven rulebooks side by side, each with its official source.",
-    aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", topicsLabel: "Question",
+    by: "by Taza", brandLabel: "Taza, the best map of Dubai property: taza.ae", aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", topicsLabel: "Question",
     since: "In force since {d}", whenRead: "In force when read", gapTag: "No readable official source", read: "Source read {d}",
     until: "Until {d}", fromTo: "{a} to {b}", fromOnly: "From {d}", sources: "Sources", lawTitle: "Law and article", beforeTitle: "Earlier rule",
     said: `Often said as if it were UAE-wide: <b lang="en" dir="ltr">“{q}”</b> It is Dubai's rule.`,
@@ -22,13 +22,13 @@ export const words = {
     limits2: `Several figures come from service pages, not from a published fee instrument: the Sharjah and Ajman lease attestation fees, the Ras Al Khaimah mortgage fee and Abu Dhabi's 2% sale fee. Abu Dhabi's 0% rent rise was announced on 3 June 2026 "until further notice". Free zones, hotel apartments, government housing grants and commercial-only rules are not covered.`,
     limits3: "Information from public sources, not legal advice. The Arabic text of a law and the authority's own page prevail. None of the authorities named here has reviewed or endorsed this work. The small maps are a simplified drawing of the emirates' outlines from OpenStreetMap; they have no legal meaning.",
     whoTitle: "Who made it",
-    who: `${taza} is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.`,
+    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos", failed: "The data did not load. Please try again.",
   },
   ar: {
     title: "قواعد العقارات في الإمارات السبع", h1: "قواعد العقارات في الإمارات السبع",
     lead: "معظم قواعد العقارات في الإمارات تضعها كل إمارة لنفسها. اختر سؤالاً واقرأ قواعد الإمارات السبع جنباً إلى جنب، ولكل قاعدة مصدرها الرسمي.",
-    aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", topicsLabel: "السؤال",
+    by: "من Taza", brandLabel: "Taza، أفضل خريطة لعقارات دبي: taza.ae", aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", topicsLabel: "السؤال",
     since: "يسري من {d}", whenRead: "سارٍ عند القراءة", gapTag: "لا مصدر رسمي متاح", read: "تاريخ قراءة المصدر: {d}",
     until: "حتى {d}", fromTo: "من {a} إلى {b}", fromOnly: "من {d}", sources: "المصادر", lawTitle: "التشريع والمادة", beforeTitle: "قاعدة سابقة",
     said: `يُقال كثيراً كأنه يسري في كل الإمارات: <b lang="en" dir="ltr">“{q}”</b> وهو قاعدة دبي وحدها.`,
@@ -46,7 +46,7 @@ export const words = {
     limits2: "بعض الأرقام مأخوذة من صفحات الخدمات لا من أداة رسوم منشورة: رسوم تصديق عقود الإيجار في الشارقة وعجمان، ورسم الرهن في رأس الخيمة، ورسم البيع 2% في أبوظبي. أُعلنت زيادة الإيجار بنسبة 0% في أبوظبي في 3 يونيو 2026 «حتى إشعار آخر». لا تشمل البيانات المناطق الحرة والشقق الفندقية ومنح الإسكان الحكومي والقواعد الخاصة بالعقارات التجارية وحدها.",
     limits3: "معلومات من مصادر عامة وليست استشارة قانونية؛ النص العربي للقانون وصفحة الجهة الرسمية هما المرجع. لم تراجع أي من الجهات المذكورة هذا العمل ولم تعتمده. الخرائط الصغيرة رسم مبسّط لحدود الإمارات من OpenStreetMap وليس لها أي دلالة قانونية.",
     whoTitle: "من أعدّها",
-    who: `${taza} شركة في دبي تقدّم خريطة مجانية لمنازل دبي وتنشر بيانات وأدوات مفتوحة عن المدينة.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي.`,
     moreTitle: "تجارب أخرى", failed: "لم يتم تحميل البيانات. حاول مرة أخرى.",
   },
 };

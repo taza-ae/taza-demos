@@ -5,7 +5,7 @@ export const words = {
   en: {
     title: "Dubai rent cheques: dates, amounts and words", h1: "A Dubai rent, split into cheques",
     lead: "Type the rent, the first day and the number of cheques. You get the dates, amounts that add up to the fils, and each amount in English and Arabic words.",
-    aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close",
+    by: "by Taza", brandLabel: "Taza, the best map of Dubai property: taza.ae", aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close",
     rentLabel: "Rent for the whole term, AED", startLabel: "Tenancy starts", countLabel: "Number of cheques",
     weekendLabel: "A date that falls on a weekend", wKeep: "Stays", wNext: "Next working day", wPrev: "Working day before",
     moreSet: "More settings", termLabel: "Term, months", depositLabel: "Security deposit, AED",
@@ -40,13 +40,13 @@ export const words = {
     dataTitle: "Where it comes from",
     data1: `The dates, amounts and words are worked out in your browser by our open library ${lib}, tested on 3,360 amounts in words and 47 schedules. What you type is not sent anywhere. Amounts in words are for UAE dirhams and fils only, up to 999,999,999,999.99.`,
     whoTitle: "Who made it",
-    who: `${taza} is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.`,
+    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos",
   },
   ar: {
     title: "شيكات الإيجار في دبي: التواريخ والمبالغ والتفقيط", h1: "شيكات الإيجار في دبي",
     lead: "اكتب الإيجار وأول يوم وعدد الشيكات. تحصل على التواريخ، ومبالغ مجموعها يساوي الإيجار حتى الفلس، وكل مبلغ مكتوبًا بالكلمات بالإنجليزية والعربية.",
-    aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق",
+    by: "من Taza", brandLabel: "Taza، أفضل خريطة لعقارات دبي: taza.ae", aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق",
     rentLabel: "إيجار المدة كاملة، بالدرهم", startLabel: "بداية الإيجار", countLabel: "عدد الشيكات",
     weekendLabel: "تاريخ يقع في عطلة نهاية الأسبوع", wKeep: "يبقى", wNext: "يوم العمل التالي", wPrev: "يوم العمل السابق",
     moreSet: "إعدادات أخرى", termLabel: "المدة بالأشهر", depositLabel: "مبلغ التأمين، بالدرهم",
@@ -81,7 +81,7 @@ export const words = {
     dataTitle: "مصدر البيانات",
     data1: `التواريخ والمبالغ والكلمات تحسبها في متصفحك مكتبتنا المفتوحة ${lib}، وقد اختُبرت على <span class="num">3,360</span> مبلغًا بالكلمات و47 جدولًا. ما تكتبه لا يُرسل إلى أي مكان. التفقيط للدرهم الإماراتي والفلس فقط، حتى <span class="num">999,999,999,999.99</span>.`,
     whoTitle: "من أعدّها",
-    who: `${taza} شركة في دبي تقدّم خريطة مجانية لمنازل دبي وتنشر بيانات وأدوات مفتوحة عن المدينة. لم يراجع النص العربي متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. لم يراجع النص العربي متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى",
   },
 };

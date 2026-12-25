@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Every app names its maker on the first screen: a small "by Taza · taza.ae" link in the bar, beside the buttons.
+- The line about Taza in the About panels and the Space cards follows the current wording.
+
 ## 1.1.0
 
 - Metro: corrected trips from dubai-metro 1.1.0. December 2023 rises at 23 stations, where the source gave the month in two

@@ -4,7 +4,7 @@ export const words = {
   en: {
     title: "What you pay before the keys to a rented home in Dubai", h1: "What you pay before the keys to a rented home in Dubai",
     lead: "Rent paid ahead, money that comes back, money that is gone. Each figure comes from an official page or, for customs, a dated press source.",
-    aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", askLabel: "Your lease",
+    by: "by Taza", brandLabel: "Taza, the best map of Dubai property: taza.ae", aboutBtn: "About", themeBtn: "Light or dark", closeBtn: "Close", askLabel: "Your lease",
     rent: "Yearly rent, AED", home: "Home", flat: "Flat", villa: "Villa", furn: "Furnished", no: "No", yes: "Yes",
     cheques: "Rent cheques", broker: "Through a broker", more: "Your contract's figures and extras",
     dep: "Deposit, % of rent", com: "Commission, % of rent", ejari: "Ejari", online: "Online", centre: "Trustee centre",
@@ -33,13 +33,13 @@ export const words = {
     limits2: "VAT on DEWA's activation and move-out charges is not stated on DEWA's pages and is not added. The rent increase in year two is your input; the legal cap needs the official DLD Rental Index, which this dataset does not hold.",
     limits3: "This is information from public sources, not legal or financial advice. The authority's own page, the Arabic text of a law and your signed contract prevail. None of the authorities named has reviewed or endorsed this work. The Arabic text was written by us and has not yet been read by a native speaker.",
     whoTitle: "Who made it",
-    who: `${taza} is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.`,
+    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos",
   },
   ar: {
     title: "ما تدفعه قبل استلام مفاتيح منزل مستأجر في دبي", h1: "ما تدفعه قبل استلام مفاتيح منزل مستأجر في دبي",
     lead: "إيجار مدفوع مقدماً، ومال يعود إليك، ومال لا يعود. كل رقم من صفحة رسمية، أو من مصدر صحفي مؤرخ إذا كان عُرفاً.",
-    aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", askLabel: "عقد إيجارك",
+    by: "من Taza", brandLabel: "Taza، أفضل خريطة لعقارات دبي: taza.ae", aboutBtn: "حول الصفحة", themeBtn: "فاتح أو داكن", closeBtn: "إغلاق", askLabel: "عقد إيجارك",
     rent: "الإيجار السنوي بالدرهم", home: "المنزل", flat: "شقة", villa: "فيلا", furn: "مفروش", no: "لا", yes: "نعم",
     cheques: "عدد شيكات الإيجار", broker: "عن طريق وسيط", more: "أرقام عقدك والمصاريف الإضافية",
     dep: "التأمين، % من الإيجار", com: "العمولة، % من الإيجار", ejari: "إيجاري", online: "عبر الإنترنت", centre: "مركز أمناء الخدمات",
@@ -68,7 +68,7 @@ export const words = {
     limits2: "ضريبة القيمة المضافة على رسوم التفعيل والإيقاف غير مذكورة في صفحات الهيئة ولم تُضف. تغير الإيجار في السنة الثانية تدخله أنت، والحد القانوني يحتاج إلى مؤشر الإيجارات الرسمي لدائرة الأراضي والأملاك، وهو غير موجود في هذه البيانات.",
     limits3: "هذه معلومات من مصادر عامة وليست استشارة قانونية أو مالية. صفحة الجهة الرسمية والنص العربي للقانون وعقدك الموقّع هي المرجع. لم تراجع أي من الجهات المذكورة هذا العمل ولم تعتمده. النص العربي كتبناه نحن ولم يراجعه بعدُ متحدث أصلي باللغة العربية، وشروح البنود معروضة بالإنجليزية كما وردت في السجلات.",
     whoTitle: "من أعدّها",
-    who: `${taza} شركة في دبي تقدّم خريطة مجانية لمنازل دبي وتنشر بيانات وأدوات مفتوحة عن المدينة.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي.`,
     moreTitle: "تجارب أخرى",
   },
 };

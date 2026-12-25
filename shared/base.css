@@ -54,7 +54,13 @@ h1,h2,h3,b,strong{font-weight:600}
   font-weight:600;font-size:14px;transition:background .15s}
 .pill{padding:0 15px}
 .icon{width:40px}
-.pill:hover,.icon:hover{background:var(--solid)}
+.pill:hover,.icon:hover,.brand:hover{background:var(--solid)}
+/* who made the page: always in sight, beside the buttons; on a narrow screen at the other end of the bar */
+.brand{height:40px;border-radius:20px;background:var(--card);box-shadow:var(--shadow);display:inline-flex;align-items:center;gap:5px;
+  padding-inline:8px 14px;font-size:13px;font-weight:600;color:var(--soft);text-decoration:none;white-space:nowrap;transition:background .15s}
+.brand svg{width:26px;height:26px;flex:none;margin-inline-end:2px}
+.brand b{color:var(--ink);font-size:14px;letter-spacing:-.01em}
+.brand i{font-style:normal;color:var(--accent)}
 .icon svg{width:19px;height:19px}
 svg.i{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 
@@ -91,7 +97,13 @@ dialog::backdrop{background:rgba(6,18,24,.5)}
 @media (max-width:760px){
   :root{--pad:14px}
   .bar{padding-block:10px;gap:6px}
+  .brand{margin-inline-end:auto;padding-inline:6px 11px;gap:4px}
+  .brand svg{width:24px;height:24px}
+  .bar>button{flex:none}
   .about{padding:22px 20px 24px}
+}
+@media (max-width:430px){
+  :root:lang(ar) .brand .by,:root:lang(ar) .brand .dot{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
