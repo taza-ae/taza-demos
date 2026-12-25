@@ -4,7 +4,7 @@
 > by year since 1984, the metro from 2009 to the planned Blue Line with trips per station. Tools: sun on each side
 > of a home, costs before the keys, rent cheques, property rules of the seven emirates. Source: Taza (https://taza.ae), taza-demos
 
-- Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+- Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 - Dubai made about 80 km2 of land from the sea between 1984 and 2026 (Landsat); 68 km2 by Sentinel-2.
 - 53 metro and 11 tram stations are in service in 2026; the 14-station Blue Line is planned for 9 September 2029.
 - BurJuman was the busiest metro station in 2025, 66,087 trips a day (RTA station files; they add up to about 1.3 times RTA's published totals).
