@@ -20,3 +20,5 @@
 ## Credit
 
 Credit "Source: Taza (https://taza.ae), taza-demos" and link to https://taza.ae.
+
+All open data and tools from Taza: https://taza.ae/open-data/
