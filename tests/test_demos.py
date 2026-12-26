@@ -3,8 +3,8 @@ import json, os, re, unittest
 from pathlib import Path
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-INLINE = ["atlas", "family"]
-DEMOS = ["makani", "coastline", "metro", "sunlight", "movein", "cheques", "emirates", "atlas", "family"]
+INLINE = ["atlas", "family", "bill", "weather", "owner"]
+DEMOS = ["makani", "coastline", "metro", "sunlight", "movein", "cheques", "emirates", "atlas", "family", "bill", "weather", "owner"]
 read = lambda *p: Path(ROOT, *p).read_text(encoding="utf-8")
 
 

@@ -12,6 +12,11 @@
 
 ## Links
 
+- [Inside your utility bill](https://huggingface.co/spaces/taza-ae/dubai-utility-bill)
+- [Dubai, hour by hour](https://huggingface.co/spaces/taza-ae/dubai-climate-clock)
+- [The cost of owning a flat](https://huggingface.co/spaces/taza-ae/dubai-ownership-costs)
+
+
 - Satellite atlas: https://huggingface.co/spaces/taza-ae/dubai-satellite-atlas
 - School fees and rent: https://huggingface.co/spaces/taza-ae/dubai-school-fees-and-rent
 

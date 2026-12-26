@@ -1,0 +1,5 @@
+#controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.hours{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;direction:ltr;margin:16px 0}
+.hours button{padding:9px 0;font-size:13px;border:none;border-radius:9px}
+.hours button span{display:block;font-weight:400;margin-bottom:3px}.hours button[aria-pressed=true]{outline:3px solid #ea6938;outline-offset:0}
+@media(max-width:720px){#controls{grid-template-columns:1fr 1fr}.hours{gap:5px}}

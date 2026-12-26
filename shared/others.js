@@ -1,6 +1,9 @@
 // The family of demos, linked from each about sheet, with the buying-cost calculator that lives in its own repository.
 import { $, onChange, lang } from "./ui.js";
 const demos = [
+  { id: "bill", space: "dubai-utility-bill", en: "Inside your utility bill", ar: "تفاصيل الفاتورة" },
+  { id: "weather", space: "dubai-climate-clock", en: "Dubai, hour by hour", ar: "مناخ دبي" },
+  { id: "owner", space: "dubai-ownership-costs", en: "The cost of owning a flat", ar: "تكلفة امتلاك شقة" },
   { id: "atlas", space: "dubai-satellite-atlas", en: "Dubai in three layers", ar: "دبي في ثلاث طبقات" },
   { id: "family", space: "dubai-school-fees-and-rent", en: "School fees and rent", ar: "الرسوم المدرسية والإيجار" },
   { id: "makani", space: "makani-finder", en: "Makani finder", ar: "الباحث عن مكاني" },

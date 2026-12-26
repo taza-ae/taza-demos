@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0
+
+- Utilities. Compare electricity, water, fuel, meter charges, tax and municipal fees between two usage scenarios.
+- Climate. Explore 24 local hours in four regions using 10,368 point, period, month and hour combinations.
+- Ownership. Compare service charge benchmarks from 26 areas and export a holding cost schedule.
+- Bilingual English and Arabic interfaces, dark mode and local CSV exports.
+
 ## 1.2.0
 
 - The satellite atlas compares vegetation, built-up area and night-time radiance in 5,226 one-kilometre cells for 2015 and 2020. Each cell has a share link and CSV export.

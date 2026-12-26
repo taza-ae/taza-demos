@@ -17,7 +17,21 @@ static files, English and Arabic, light and dark.
 
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319454)
 
-## Two new tools
+## Three tools for a home in Dubai
+
+<table><tr>
+<td width="33%"><a href="https://huggingface.co/spaces/taza-ae/dubai-utility-bill"><img alt="Inside your utility bill" src="demos/bill/cover.jpg"></a></td>
+<td width="33%"><a href="https://huggingface.co/spaces/taza-ae/dubai-climate-clock"><img alt="Dubai, hour by hour" src="demos/weather/cover.jpg"></a></td>
+<td width="33%"><a href="https://huggingface.co/spaces/taza-ae/dubai-ownership-costs"><img alt="The cost of owning a flat" src="demos/owner/cover.jpg"></a></td>
+</tr></table>
+
+- [Inside your utility bill](https://huggingface.co/spaces/taza-ae/dubai-utility-bill)
+- [Dubai, hour by hour](https://huggingface.co/spaces/taza-ae/dubai-climate-clock)
+- [The cost of owning a flat](https://huggingface.co/spaces/taza-ae/dubai-ownership-costs)
+
+Compare residential utility use under one December 2026 tariff schedule. Explore shaded outdoor comfort at four ERA5 grid points from 1940 to November 2026. Model annual expenses, interest and one-off charges for an apartment. Every tool exports CSV and processes inputs locally. See the individual cards for data periods and limits.
+
+## Satellite atlas and family planner
 
 <table><tr>
 <td width="50%"><a href="https://huggingface.co/spaces/taza-ae/dubai-satellite-atlas"><img src="demos/atlas/cover.jpg" alt="Dubai in three layers"></a></td>
@@ -61,6 +75,11 @@ python -m http.server -d dist 8000    # then open http://localhost:8000/coastlin
 There is nothing to install. `dist/<name>/` works on any static host. Add `?lang=ar` for Arabic or `?theme=dark` for the dark theme.
 
 ## How they are made
+
+For the utility, climate and ownership tools, place full checkouts of [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs),
+[dubai-climate](https://github.com/taza-ae/dubai-climate) and [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields)
+beside this repository. Run `python tools/build_trio.py` to rebuild from pinned revisions, then `python tools/build.py`.
+
 
 The atlas and family planner use [a reproducible build](tools/refresh_pair.py). To refresh their bundled tables, place clones of
 [dubai-from-space](https://github.com/taza-ae/dubai-from-space), [dubai-night-lights](https://github.com/taza-ae/dubai-night-lights),

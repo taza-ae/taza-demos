@@ -1,0 +1,16 @@
+label{display:grid;gap:5px;align-content:end;min-width:0;color:var(--muted);font-size:14px}
+input,select{min-width:0;width:100%;font-size:16px}
+input:invalid{border-color:#de592d}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:16px 0}
+.item{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.item span{flex:1}.item strong{font-weight:600}
+.answer{background:var(--soft);color:var(--primary);padding:18px;border-radius:14px;margin-bottom:14px}
+.answer strong{display:block;margin:7px 0}
+.section{margin-top:16px}
+.bar{height:10px;margin:9px 0 15px;background:var(--line);overflow:hidden;border-radius:6px}
+.bar i{background:#0d9987;height:100%;display:block}
+details{margin:15px 0}details p,.hint{margin:10px 0}
+details small{display:block}
+table{width:100%;border-spacing:0;font-size:14px;text-align:end}td,th{padding:7px 3px;border-bottom:1px solid var(--line);text-align:end}td:first-child,th:first-child{text-align:start}
+footer details{margin:0}
+@media(max-width:400px){label{font-size:13px}.fields{gap:9px}.item{font-size:14px}input,select{padding:9px 6px}table{font-size:13px}}
