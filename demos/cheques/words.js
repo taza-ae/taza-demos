@@ -40,7 +40,7 @@ export const words = {
     dataTitle: "Where it comes from",
     data1: `The dates, amounts and words are worked out in your browser by our open library ${lib}, tested on 3,360 amounts in words and 47 schedules. What you type is not sent anywhere. Amounts in words are for UAE dirhams and fils only, up to 999,999,999,999.99.`,
     whoTitle: "Who made it",
-    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
+    who: `${taza}: the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos",
   },
   ar: {
@@ -81,7 +81,7 @@ export const words = {
     dataTitle: "مصدر البيانات",
     data1: `التواريخ والمبالغ والكلمات تحسبها في متصفحك مكتبتنا المفتوحة ${lib}، وقد اختُبرت على <span class="num">3,360</span> مبلغًا بالكلمات و47 جدولًا. ما تكتبه لا يُرسل إلى أي مكان. التفقيط للدرهم الإماراتي والفلس فقط، حتى <span class="num">999,999,999,999.99</span>.`,
     whoTitle: "من أعدّها",
-    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. لم يراجع النص العربي متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. لم يراجع النص العربي متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى",
   },
 };

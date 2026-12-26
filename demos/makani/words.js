@@ -23,7 +23,7 @@ export const words = {
     data1: `The sums are done by our open library ${A("https://github.com/taza-ae/makani", "makani")} for JavaScript and Python. Checked against 1,761 of the Municipality's own points, it lands within 1.3&nbsp;m.`,
     data2: `The map is drawn from ${A("https://openfreemap.org", "OpenFreeMap")} tiles with data by ${A("https://www.openstreetmap.org/copyright", "OpenStreetMap")} contributors. Your browser loads these tiles from OpenFreeMap (${A("https://openfreemap.org/privacy/", "its privacy page")}). What you type is not sent anywhere. Dubai Municipality has not reviewed this page.`,
     whoTitle: "Who made it",
-    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
+    who: `${taza}: the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos",
   },
   ar: {
@@ -48,7 +48,7 @@ export const words = {
     data1: `تُجري الحساب مكتبتنا المفتوحة ${A("https://github.com/taza-ae/makani", "makani")} للغتي JavaScript وPython. عند مقارنتها مع 1,761 نقطة من نقاط البلدية كان الفرق أقل من 1.3 متر.`,
     data2: `الخريطة مرسومة من مربعات ${A("https://openfreemap.org", "OpenFreeMap")} ببيانات المساهمين في ${A("https://www.openstreetmap.org/copyright", "OpenStreetMap")}. يحمّل متصفحك هذه المربعات من OpenFreeMap (${A("https://openfreemap.org/privacy/", "سياسة الخصوصية")}). ما تكتبه لا يُرسل إلى أي مكان. لم تراجع بلدية دبي هذه الصفحة.`,
     whoTitle: "من أعدّها",
-    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. النص العربي لم يراجعه متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. النص العربي لم يراجعه متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى",
   },
 };

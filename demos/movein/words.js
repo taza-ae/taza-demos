@@ -33,7 +33,7 @@ export const words = {
     limits2: "VAT on DEWA's activation and move-out charges is not stated on DEWA's pages and is not added. The rent increase in year two is your input; the legal cap needs the official DLD Rental Index, which this dataset does not hold.",
     limits3: "This is information from public sources, not legal or financial advice. The authority's own page, the Arabic text of a law and your signed contract prevail. None of the authorities named has reviewed or endorsed this work. The Arabic text was written by us and has not yet been read by a native speaker.",
     whoTitle: "Who made it",
-    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
+    who: `${taza}: the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos",
   },
   ar: {
@@ -68,7 +68,7 @@ export const words = {
     limits2: "ضريبة القيمة المضافة على رسوم التفعيل والإيقاف غير مذكورة في صفحات الهيئة ولم تُضف. تغير الإيجار في السنة الثانية تدخله أنت، والحد القانوني يحتاج إلى مؤشر الإيجارات الرسمي لدائرة الأراضي والأملاك، وهو غير موجود في هذه البيانات.",
     limits3: "هذه معلومات من مصادر عامة وليست استشارة قانونية أو مالية. صفحة الجهة الرسمية والنص العربي للقانون وعقدك الموقّع هي المرجع. لم تراجع أي من الجهات المذكورة هذا العمل ولم تعتمده. النص العربي كتبناه نحن ولم يراجعه بعدُ متحدث أصلي باللغة العربية، وشروح البنود معروضة بالإنجليزية كما وردت في السجلات.",
     whoTitle: "من أعدّها",
-    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي.`,
     moreTitle: "تجارب أخرى",
   },
 };

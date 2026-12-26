@@ -1,6 +1,6 @@
 {
   "title": "taza-demos: Dubai, as small maps",
-  "description": "<p>Seven small static pages about Dubai. Three maps: a finder for Makani address numbers, the coastline year by year since 1984, and the metro network from 2009 to the planned Blue Line with trips per station. Four tools: sun on each side of a home, costs before the keys, rent cheques and the property rules of the seven emirates. English and Arabic. Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, taza-demos.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
+  "description": "<p>Four interactive maps and five calculators and reference tools for Dubai, in English and Arabic. Built by Taza. All nine work in a browser.</p><p>The <a href=\"https://huggingface.co/spaces/taza-ae/dubai-satellite-atlas\">satellite atlas</a> compares vegetation, estimated building footprint and night light across 5,226 grid cells in 2015 and 2020. The <a href=\"https://huggingface.co/spaces/taza-ae/dubai-school-fees-and-rent\">school fees and rent planner</a> compares two household budgets using 2024/25 tuition and December 2025 to November 2026 leases or locally entered figures.</p><p>Other tools cover Makani addresses, coastlines, metro stations, sunlight, move-in costs, rent cheques and property rules. Source: <a href=\"https://taza.ae/\">Taza</a>, taza-demos. Code under MIT. See LICENSE-DATA.md for separate data terms including KHDA open data conditions.</p>",
   "upload_type": "software",
   "creators": [
     {
@@ -16,7 +16,11 @@
     "land reclamation",
     "metro",
     "Makani",
-    "Arabic"
+    "Arabic",
+    "satellite imagery",
+    "night lights",
+    "school fees",
+    "housing costs"
   ],
   "related_identifiers": [
     {
@@ -43,6 +47,16 @@
       "identifier": "https://github.com/taza-ae",
       "relation": "isPartOf",
       "resource_type": "other"
+    },
+    {
+      "identifier": "https://huggingface.co/spaces/taza-ae/dubai-satellite-atlas",
+      "relation": "isVariantFormOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://huggingface.co/spaces/taza-ae/dubai-school-fees-and-rent",
+      "relation": "isVariantFormOf",
+      "resource_type": "software"
     }
   ],
   "access_right": "open",

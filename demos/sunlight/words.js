@@ -38,7 +38,7 @@ export const words = {
     data1: `The tables and functions of the open dataset ${data}. Sun position follows NOAA's solar calculator, after Jean Meeus's formulas. Strength comes from the Bird and Hulstrom (1981) clear-sky model, fed with Dubai's median dust from the Copernicus Atmosphere Monitoring Service and water vapour and pressure from ERA5 for each month.`,
     data2: "Light on a wall is direct sun times the cosine of the angle it strikes at, plus half the sky light and half the light reflected from the ground. Against ERA5's cloudless hours over Dubai the model runs about 7% higher on flat ground: it is an upper bound for a clear day.",
     whoTitle: "Who made it",
-    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
+    who: `${taza}: the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos", failed: "The data did not load. Please try again.",
   },
   ar: {
@@ -78,7 +78,7 @@ export const words = {
     data1: `جداول ودوال مجموعة البيانات المفتوحة ${data}. موقع الشمس وفق حاسبة الشمس لدى NOAA، استنادًا إلى معادلات جان ميوس. والقوة من نموذج السماء الصافية لبيرد وهولستروم (1981)، بمدخلات شهرية لدبي: وسيط الغبار من خدمة كوبرنيكوس لمراقبة الغلاف الجوي، وبخار الماء والضغط من ERA5.`,
     data2: "الضوء على الجدار هو الشمس المباشرة مضروبة في جيب تمام زاوية سقوطها، مضافًا إليها نصف ضوء السماء ونصف الضوء المنعكس عن الأرض. مقارنةً بساعات ERA5 الخالية من الغيوم فوق دبي يعطي النموذج نحو 7% أكثر على الأرض المستوية: فهو حد أعلى ليوم صافٍ.",
     whoTitle: "من أعدّها",
-    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. لم يراجع النص العربي متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. لم يراجع النص العربي متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى", failed: "لم يتم تحميل البيانات. حاول مرة أخرى.",
   },
 };

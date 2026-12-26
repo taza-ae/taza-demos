@@ -3,7 +3,8 @@ import json, os, re, unittest
 from pathlib import Path
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-DEMOS = ["makani", "coastline", "metro", "sunlight", "movein", "cheques", "emirates"]
+INLINE = ["atlas", "family"]
+DEMOS = ["makani", "coastline", "metro", "sunlight", "movein", "cheques", "emirates", "atlas", "family"]
 read = lambda *p: Path(ROOT, *p).read_text(encoding="utf-8")
 
 
@@ -15,13 +16,19 @@ class Pages(unittest.TestCase):
 
     def test_both_languages_have_the_same_keys(self):
         for d in DEMOS:
+            if d in INLINE:
+                app = read("demos", d, "app.js")
+                self.assertGreater(app.count("tr("), 15)
+                self.assertRegex(app, r"[ء-ي]")
+                self.assertIn('id="language"', read("demos", d, "index.html"))
+                continue
             en, ar = read("demos", d, "words.js").split("\n  ar: {")
             keys = lambda s: set(re.findall(r"(?:^|[{,])\s*(\w+): [\"`\[({]", s, re.M)) - {"en", "ar", "words"}
             self.assertEqual(keys(en) ^ keys(ar), set(), d)
 
     def test_marked_text_has_words(self):
         for d in DEMOS:
-            words = read("demos", d, "words.js")
+            words = read("demos", d, "app.js" if d in INLINE else "words.js")
             for key in re.findall(r'data-(?:t|label)="(\w+)"', read("demos", d, "index.html")):
                 self.assertRegex(words, rf"\b{key}:", f"{d}: {key}")
 

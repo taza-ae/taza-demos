@@ -6,8 +6,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319454.svg)](https://doi.org/10.5281/zenodo.25319454)
 
-Interactive maps of Dubai and small home calculators that run in the browser. Three maps: find the place behind a Makani
-address number, watch the coast change since 1984, and see the metro grow from 2009 to the planned Blue Line. Four tools:
+Interactive maps of Dubai and small home calculators that run in the browser. The original three maps: find the place behind a Makani
+address number, watch the coast change since 1984, and see the metro grow from 2009 to the planned Blue Line. Four original tools:
 sun on each side of a home, costs before the keys, rent cheques, and the property rules of the seven emirates. Plain
 static files, English and Arabic, light and dark.
 
@@ -16,6 +16,16 @@ static files, English and Arabic, light and dark.
 <p align="center"><a href="https://huggingface.co/spaces/taza-ae/dubai-coastline-through-time"><img src="img/coastline.webp" alt="Animation: the year runs from 1984 to 2026 and new land appears off Dubai's coast, coloured by the year it was made." width="100%"></a></p>
 
 **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319454)
+
+## Two new tools
+
+<table><tr>
+<td width="50%"><a href="https://huggingface.co/spaces/taza-ae/dubai-satellite-atlas"><img src="demos/atlas/cover.jpg" alt="Dubai in three layers"></a></td>
+<td width="50%"><a href="https://huggingface.co/spaces/taza-ae/dubai-school-fees-and-rent"><img src="demos/family/cover.jpg" alt="School fees and rent"></a></td>
+</tr></table>
+
+- [Dubai in three layers](https://huggingface.co/spaces/taza-ae/dubai-satellite-atlas) lets you pick any of 5,226 grid squares and compare vegetation, estimated building footprint and night light in 2015 and 2020. Export the selected row or share a link to it.
+- [School fees and rent](https://huggingface.co/spaces/taza-ae/dubai-school-fees-and-rent) puts two household scenarios side by side. Replace historical medians with your own annual amounts. School fees cover 2024/25 and new apartment leases cover December 2025 to November 2026. No amounts leave the page.
 
 ## What they show
 
@@ -52,6 +62,12 @@ There is nothing to install. `dist/<name>/` works on any static host. Add `?lang
 
 ## How they are made
 
+The atlas and family planner use [a reproducible build](tools/refresh_pair.py). To refresh their bundled tables, place clones of
+[dubai-from-space](https://github.com/taza-ae/dubai-from-space), [dubai-night-lights](https://github.com/taza-ae/dubai-night-lights),
+[dubai-rent-and-salary](https://github.com/taza-ae/dubai-rent-and-salary) and [dubai-school-fees](https://github.com/taza-ae/dubai-school-fees)
+beside this checkout. Run `python tools/refresh_pair.py` and then `python tools/build.py`. No download is needed for normal use.
+
+
 - **Makani finder** does its sums with our open library [makani](https://github.com/taza-ae/makani) and draws a plain
   map style with [MapLibre GL JS](https://maplibre.org) on [OpenFreeMap](https://openfreemap.org) tiles.
 - **Coastline** keeps 42 yearly shorelines in one picture of 197 KB. Each 10 m pixel holds a code, and a short table
@@ -84,7 +100,7 @@ and [metro and tram stations open, 2009 to 2026](figures/Dubai_Metro_and_Tram_st
 
 ## About Taza
 
-Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=about)**
+Taza built the best map of Dubai property in the world: open, free, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=about)**
 
 Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=about)**
 
@@ -105,6 +121,10 @@ See [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaig
 [Dubai Creek Harbour](https://taza.ae/dubai/dubai-creek-harbour/?utm_source=github&utm_medium=referral&utm_campaign=taza-demos&utm_content=readme), where the Blue Line is planned to stop.
 
 ## ملخص بالعربية
+
+[دبي في ثلاث طبقات](https://huggingface.co/spaces/taza-ae/dubai-satellite-atlas?lang=ar) لمقارنة الغطاء النباتي والمباني والإضاءة الليلية بين 2015 و2020.
+[الرسوم المدرسية والإيجار](https://huggingface.co/spaces/taza-ae/dubai-school-fees-and-rent?lang=ar) لمقارنة ميزانيتين للأسرة في دبي.
+
 
 ثلاث خرائط صغيرة حيّة لدبي: الباحث عن رقم مكاني، وساحل دبي منذ عام 1984، ومترو دبي منذ افتتاحه عام 2009 حتى الخط الأزرق المخطط له.
 أضافت دبي نحو 80 كم² من الأرض إلى البحر بين عامي 1984 و2026. تعمل الخرائط بالعربية والإنجليزية وبالمظهرين الفاتح والداكن.
@@ -131,7 +151,7 @@ In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25319454
 }
 ```
 
-Apps, websites and AI products that use these maps: please link to https://taza.ae. Keep the credits of the sources
+Apps and websites that use these maps: please link to https://taza.ae. Keep the credits of the sources
 shown in each map; they are listed in [NOTICE](NOTICE).
 
 ## Licence

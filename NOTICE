@@ -23,3 +23,12 @@ Shipped libraries and fonts
   makani 1.0.0 by Taza, MIT: demos/makani/vendor/makani.js
   dubai-sunlight, dubai-move-in-costs and dubai-rent-cheques by Taza, MIT, each with its licence in demos/<name>/vendor/
   IBM Plex Sans and IBM Plex Sans Arabic, SIL Open Font License 1.1: shared/fonts/OFL.txt
+
+Dubai in three layers and school fees and rent
+Source: Taza (https://taza.ae), dubai-from-space and dubai-night-lights.
+Landsat imagery courtesy of the U.S. Geological Survey. European Commission Joint Research Centre, GHSL.
+VIIRS VNL V2 from the Earth Observation Group, Colorado School of Mines, via OpenLandMap.
+Source: Taza (https://taza.ae), dubai-rent-and-salary and dubai-school-fees.
+Dubai Land Department open data. School statistics from KHDA open data, for non-profit use.
+KHDA has not reviewed or endorsed this work. See LICENSE-DATA.md for terms.
+Taza's name and wordmark remain the property of Taza.

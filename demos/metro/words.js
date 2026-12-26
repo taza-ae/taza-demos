@@ -26,7 +26,7 @@ export const words = {
     data2: "Compare stations with each other, not early years with late ones: from 2022 the station files add up to about 1.31 times RTA's published total. Some months are missing. Tram counts after 2020 look wrong in the source and are left out.",
     data3: "The Blue Line runs through the districts RTA names, not along the engineering route. Its stations may lie 1 to 2 km from the points shown, and International City 3 has no published place.",
     whoTitle: "Who made it",
-    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
+    who: `${taza}: the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos", failed: "The data did not load. Please try again.",
   },
   ar: {
@@ -54,7 +54,7 @@ export const words = {
     data2: "قارن المحطات بعضها ببعض، لا السنوات الأولى بالأخيرة: منذ 2022 يبلغ مجموع ملفات المحطات نحو 1.31 ضعف الرقم الذي تنشره الهيئة. بعض الأشهر ناقصة. أعداد الترام بعد 2020 تبدو غير صحيحة في المصدر فلم نعرضها.",
     data3: "يمر الخط الأزرق هنا بالمناطق التي ذكرتها الهيئة، لا بالمسار الهندسي. قد تبعد محطاته كيلومترًا أو اثنين عن النقاط المعروضة، ولم يُنشر موقع محطة المدينة العالمية 3.",
     whoTitle: "من أعدّها",
-    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. كتبنا نحن أسماء 35 محطة بالعربية، ولم يراجع النص العربي متحدث أصلي بعد.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. كتبنا نحن أسماء 35 محطة بالعربية، ولم يراجع النص العربي متحدث أصلي بعد.`,
     moreTitle: "تجارب أخرى", failed: "لم يتم تحميل البيانات. حاول مرة أخرى.",
   },
 };

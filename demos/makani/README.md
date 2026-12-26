@@ -48,7 +48,7 @@ Dubai Municipality has not reviewed this page.
 
 ## Who made it
 
-[Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best. [What we do for you](https://taza.ae/about/)
+[Taza](https://taza.ae/): the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best. [What we do for you](https://taza.ae/about/)
 
 Source code of this Space: [github.com/taza-ae/taza-demos](https://github.com/taza-ae/taza-demos) (MIT).
 

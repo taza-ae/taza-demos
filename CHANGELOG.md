@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
+
+- The satellite atlas compares vegetation, built-up area and night-time radiance in 5,226 one-kilometre cells for 2015 and 2020. Each cell has a share link and CSV export.
+- The school fees and rent planner compares two budgets for up to four children, with separate source dates and editable annual amounts.
+- Both tools run locally in English and Arabic. The data build uses four fixed public source revisions.
 
 - Every app names its maker on the first screen: a small "by Taza · taza.ae" link in the bar, beside the buttons.
 - The line about Taza in the About panels and the Space cards follows the current wording.

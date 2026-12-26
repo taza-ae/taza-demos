@@ -19,7 +19,7 @@ export const words = {
     data2: "The map itself is smoothed for viewing: each spot keeps one or two years of change, and changes under 0.8 hectares are left out. Breakwaters and beaches count as land. 1985 has no clear picture. This is not a survey.",
     credit: "Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus Sentinel data (2017–2026).",
     whoTitle: "Who made it",
-    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.",
+    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a>: the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best.",
     moreTitle: "More demos",
   },
   ar: {
@@ -42,7 +42,7 @@ export const words = {
     data2: "الخريطة نفسها مبسّطة للعرض: تحتفظ كل نقطة بسنة تغيّر واحدة أو سنتين، وحُذفت التغيّرات الأصغر من 0.8 هكتار. تُحسب كواسر الأمواج والشواطئ أرضًا. لا توجد صورة واضحة لعام 1985. هذه ليست خريطة مساحية رسمية.",
     credit: "صور لاندسات مقدّمة من هيئة المسح الجيولوجي الأمريكية. تحتوي على بيانات كوبرنيكوس سنتينل معدّلة (2017–2026).",
     whoTitle: "من أعدّها",
-    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a>: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. النص العربي لم يراجعه متحدث أصلي بعد.",
+    who: "<a href=\"https://taza.ae/\" target=\"_blank\" rel=\"noopener\">Taza</a>: أفضل خريطة لعقارات دبي، مفتوحة ومجانية. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي. النص العربي لم يراجعه متحدث أصلي بعد.",
     moreTitle: "تجارب أخرى",
   },
 };

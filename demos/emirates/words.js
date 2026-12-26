@@ -22,7 +22,7 @@ export const words = {
     limits2: `Several figures come from service pages, not from a published fee instrument: the Sharjah and Ajman lease attestation fees, the Ras Al Khaimah mortgage fee and Abu Dhabi's 2% sale fee. Abu Dhabi's 0% rent rise was announced on 3 June 2026 "until further notice". Free zones, hotel apartments, government housing grants and commercial-only rules are not covered.`,
     limits3: "Information from public sources, not legal advice. The Arabic text of a law and the authority's own page prevail. None of the authorities named here has reviewed or endorsed this work. The small maps are a simplified drawing of the emirates' outlines from OpenStreetMap; they have no legal meaning.",
     whoTitle: "Who made it",
-    who: `${taza}: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.`,
+    who: `${taza}: the best map of Dubai property, open and free. Open data and tools from the people who know Dubai homes best.`,
     moreTitle: "More demos", failed: "The data did not load. Please try again.",
   },
   ar: {
@@ -46,7 +46,7 @@ export const words = {
     limits2: "بعض الأرقام مأخوذة من صفحات الخدمات لا من أداة رسوم منشورة: رسوم تصديق عقود الإيجار في الشارقة وعجمان، ورسم الرهن في رأس الخيمة، ورسم البيع 2% في أبوظبي. أُعلنت زيادة الإيجار بنسبة 0% في أبوظبي في 3 يونيو 2026 «حتى إشعار آخر». لا تشمل البيانات المناطق الحرة والشقق الفندقية ومنح الإسكان الحكومي والقواعد الخاصة بالعقارات التجارية وحدها.",
     limits3: "معلومات من مصادر عامة وليست استشارة قانونية؛ النص العربي للقانون وصفحة الجهة الرسمية هما المرجع. لم تراجع أي من الجهات المذكورة هذا العمل ولم تعتمده. الخرائط الصغيرة رسم مبسّط لحدود الإمارات من OpenStreetMap وليس لها أي دلالة قانونية.",
     whoTitle: "من أعدّها",
-    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية، مع محادثة بالذكاء الاصطناعي. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي.`,
+    who: `${taza}: أفضل خريطة لعقارات دبي، مفتوحة ومجانية. بيانات وأدوات مفتوحة من أكثر الناس معرفة بمنازل دبي.`,
     moreTitle: "تجارب أخرى", failed: "لم يتم تحميل البيانات. حاول مرة أخرى.",
   },
 };
